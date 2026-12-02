@@ -63,6 +63,69 @@
     ]
   },
   {
+    "id": "half-marathon-intermediate-12w",
+    "name": "中階半馬｜21 公里 12 週",
+    "name_en": "Intermediate Half Marathon — 21K, 12 Weeks",
+    "level": "中階",
+    "level_en": "Intermediate",
+    "for": "已經完賽過半程馬拉松、能連續跑 60 分鐘以上，想突破個人最佳成績。適合半馬成績約 1 小時 35 分至 2 小時的跑者。",
+    "for_en": "You've finished a half marathon, can run 60 minutes non-stop, and want a new PB. Best for runners around 1:35–2:00.",
+    "weeks": 12,
+    "hours": "2–5.5",
+    "sessions": "4–5",
+    "price": "US$35",
+    "price_en": "US$35",
+    "buyUrl": "https://www.trainingpeaks.com/training-plans/running/half-marathon/tp-704772",
+    "includes": [
+      {
+        "zh": "每週 4–5 跑：間歇、節奏或半馬配速跑、輕鬆跑、長跑，全部以閾值配速百分比設定",
+        "en": "4–5 runs a week: intervals, tempo or half-marathon pace, easy runs, long run — all set as % of threshold pace"
+      },
+      {
+        "zh": "長跑從 75 分鐘拉長到 105 分鐘，後期加入半馬配速段落",
+        "en": "Long runs build from 75 to 105 minutes, with half-marathon-pace finishes"
+      },
+      {
+        "zh": "第 1、8 週 5 公里配速測驗，設定並更新你的配速區間",
+        "en": "5K pace tests in weeks 1 and 8 to set and update your zones"
+      },
+      {
+        "zh": "每週一跑前動態暖身課，附動作示範影片",
+        "en": "Monday dynamic warm-up session with demo videos"
+      },
+      {
+        "zh": "每週階段說明、裝備選用清單與賽前注意事項",
+        "en": "Weekly phase notes, gear checklist, and race-week briefing"
+      }
+    ],
+    "phases": [
+      {
+        "name": "第 1–4 週",
+        "name_en": "Weeks 1–4",
+        "desc": "基礎期：法特雷克、5K 配速間歇與節奏跑，第 4 週恢復",
+        "desc_en": "Base: fartlek, 5K-pace intervals and tempo, recovery in week 4"
+      },
+      {
+        "name": "第 5–8 週",
+        "name_en": "Weeks 5–8",
+        "desc": "強化期：拉長間歇與節奏跑，開始練半馬配速，第 8 週減量測驗",
+        "desc_en": "Build: longer intervals and tempo, first half-marathon-pace work, taper and retest in week 8"
+      },
+      {
+        "name": "第 9–11 週",
+        "name_en": "Weeks 9–11",
+        "desc": "專項期：長段落半馬配速、最長 105 分鐘長跑，第 11 週開始減量",
+        "desc_en": "Specific: long half-marathon-pace blocks, 105-minute long run, taper starts in week 11"
+      },
+      {
+        "name": "第 12 週",
+        "name_en": "Week 12",
+        "desc": "比賽週：減量後挑戰新的個人最佳",
+        "desc_en": "Race week: taper, then chase a new PB"
+      }
+    ]
+  },
+  {
     "id": "5k-speed-8w",
     "name": "5 公里速度挑戰｜8 週",
     "name_en": "5K Speed Challenge — 8 Weeks",
