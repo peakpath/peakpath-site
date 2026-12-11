@@ -133,6 +133,8 @@ nav{
 }
 .section-light .btn{background:#0d1b24;color:#eae6da;}
 .section-light .btn:hover{background:#122735;}
+.section-light .plan .tag,.section-light .chip.active{color:#eae6da;}
+.section-light .tp-profile-link:hover .tp-profile-icon{color:#eae6da;}
 .section-light .btn-ghost{background:none;border:1px solid #0d1b24;color:#0d1b24;}
 .section-light .btn-ghost:hover{background:none;border-color:#8a6428;color:#8a6428;}
 
