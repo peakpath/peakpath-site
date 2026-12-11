@@ -123,6 +123,19 @@ nav{
   .hero-light p.lede{font-size:18px;}
 }
 
+/* 淺色區塊：重新定義色彩變數，區塊內的元件會自動換成淺底深字 */
+.section-light{
+  --ink:#eae6da;--ink-2:#e2ddcf;--panel:#f4f1e8;
+  --line:rgba(13,27,36,0.14);
+  --brass:#8a6428;--brass-soft:rgba(138,100,40,0.12);
+  --paper:#0d1b24;--paper-dim:rgba(13,27,36,0.72);--paper-faint:rgba(13,27,36,0.5);
+  background:var(--ink);color:var(--paper);
+}
+.section-light .btn{background:#0d1b24;color:#eae6da;}
+.section-light .btn:hover{background:#122735;}
+.section-light .btn-ghost{background:none;border:1px solid #0d1b24;color:#0d1b24;}
+.section-light .btn-ghost:hover{background:none;border-color:#8a6428;color:#8a6428;}
+
 /* SECTION HEADERS */
 .eyebrow{font-size:13.5px;color:var(--brass);margin-bottom:14px;display:block;}
 .sec-head{max-width:640px;margin-bottom:56px;}
