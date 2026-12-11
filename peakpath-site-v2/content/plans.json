@@ -126,6 +126,65 @@
     ]
   },
   {
+    "id": "3k-speed-6w",
+    "name": "3 公里速度挑戰｜6 週",
+    "name_en": "3K Speed Challenge — 6 Weeks",
+    "level": "中階",
+    "level_en": "Intermediate",
+    "for": "已經能連續跑完 3 公里，想突破個人最佳成績，或成績停滯、想加入有系統的速度訓練。",
+    "for_en": "You can already run 3K non-stop and want a new personal best, or have plateaued and want structured speed work.",
+    "weeks": 6,
+    "hours": "2.5–3.5",
+    "sessions": "4",
+    "price": "US$35",
+    "price_en": "US$35",
+    "buyUrl": "https://www.trainingpeaks.com/training-plans/running/tp-705471/3-6",
+    "includes": [
+      {
+        "zh": "每週 4 跑：3K 配速間歇、節奏或閾值、輕鬆跑＋加速跑、長距離輕鬆跑",
+        "en": "4 runs a week: 3K-pace intervals, tempo/threshold, easy + strides, long easy run"
+      },
+      {
+        "zh": "全部以閾值配速百分比設定，自動換算成你的個人配速並同步到手錶",
+        "en": "All set as % of threshold pace, converted to your own paces and synced to your watch"
+      },
+      {
+        "zh": "第 1 週 3K 起點測驗、第 6 週速度挑戰，前後對照看見進步",
+        "en": "3K baseline test in week 1 and speed challenge in week 6 to measure progress"
+      },
+      {
+        "zh": "每堂課附中文說明，重點課程另附教練提醒",
+        "en": "Every session includes notes, with coaching cues on key workouts"
+      }
+    ],
+    "phases": [
+      {
+        "name": "第 1–3 週",
+        "name_en": "Weeks 1–3",
+        "desc": "基礎期：3K 配速間歇與節奏跑，熟悉目標配速",
+        "desc_en": "Base: 3K-pace intervals and tempo, learn your goal pace"
+      },
+      {
+        "name": "第 4 週",
+        "name_en": "Week 4",
+        "desc": "恢復週：降低強度，消化前三週累積的疲勞",
+        "desc_en": "Recovery: lower intensity to absorb the first three weeks"
+      },
+      {
+        "name": "第 5 週",
+        "name_en": "Week 5",
+        "desc": "強化期：4×4 分鐘 3K 配速，模擬比賽強度",
+        "desc_en": "Build: 4×4-minute 3K-pace session simulating race intensity"
+      },
+      {
+        "name": "第 6 週",
+        "name_en": "Week 6",
+        "desc": "挑戰週：減量後挑戰新的個人最佳",
+        "desc_en": "Challenge week: taper, then chase a new PB"
+      }
+    ]
+  },
+  {
     "id": "5k-speed-8w",
     "name": "5 公里速度挑戰｜8 週",
     "name_en": "5K Speed Challenge — 8 Weeks",
@@ -181,6 +240,69 @@
         "name_en": "Week 8",
         "desc": "比賽週：減量後挑戰新的個人最佳",
         "desc_en": "Race week: taper, then chase a new PB"
+      }
+    ]
+  },
+  {
+    "id": "10k-speed-8w",
+    "name": "10 公里速度挑戰｜8 週",
+    "name_en": "10K Speed Challenge — 8 Weeks",
+    "level": "中階",
+    "level_en": "Intermediate",
+    "for": "已經能連續跑完 10 公里，想突破個人最佳成績，或成績停滯、想加入有系統的速度訓練。",
+    "for_en": "You can already run 10K non-stop and want a new personal best, or have plateaued and want structured speed work.",
+    "weeks": 8,
+    "hours": "2.5–4.5",
+    "sessions": "3–4",
+    "price": "US$39",
+    "price_en": "US$39",
+    "buyUrl": "https://www.trainingpeaks.com/training-plans/running/10km/tp-709658/10-8",
+    "includes": [
+      {
+        "zh": "每週 3～4 跑：10K 配速或最大攝氧間歇、節奏或閾值、有氧慢跑＋加速跑、長距離有氧跑",
+        "en": "3–4 runs a week: 10K-pace or VO2max intervals, tempo/threshold, easy + strides, long aerobic run"
+      },
+      {
+        "zh": "全部以閾值配速百分比設定，自動換算成你的個人配速並同步到手錶",
+        "en": "All set as % of threshold pace, converted to your own paces and synced to your watch"
+      },
+      {
+        "zh": "第 1、8 週 10 公里測驗，同樣距離前後對照看見進步",
+        "en": "10K tests in weeks 1 and 8 over the same distance to measure progress"
+      },
+      {
+        "zh": "每週附跑前動態暖身課（含示範影片）與本週說明記事本",
+        "en": "Weekly dynamic warm-up session with demo videos, plus a weekly notes page"
+      },
+      {
+        "zh": "每堂課附中文說明與教練提醒",
+        "en": "Every session includes notes and coaching cues"
+      }
+    ],
+    "phases": [
+      {
+        "name": "第 1–3 週",
+        "name_en": "Weeks 1–3",
+        "desc": "基礎期：10K 配速間歇與節奏跑，熟悉目標配速",
+        "desc_en": "Base: 10K-pace intervals and tempo, learn your goal pace"
+      },
+      {
+        "name": "第 4 週",
+        "name_en": "Week 4",
+        "desc": "恢復週：降低強度，吸收前三週的訓練",
+        "desc_en": "Recovery: lower intensity to absorb training"
+      },
+      {
+        "name": "第 5–7 週",
+        "name_en": "Weeks 5–7",
+        "desc": "強化期：最大攝氧間歇、閾值拉長，第 7 週 3×12 分鐘 10K 配速模擬比賽",
+        "desc_en": "Build: VO2max, longer threshold, and a 3×12-minute 10K-pace race simulation in week 7"
+      },
+      {
+        "name": "第 8 週",
+        "name_en": "Week 8",
+        "desc": "測驗週：減量後再跑一次 10 公里，挑戰新的個人最佳",
+        "desc_en": "Test week: taper, then rerun the 10K and chase a new PB"
       }
     ]
   },
