@@ -100,6 +100,29 @@ nav{
 }
 .hero-visual svg{opacity:.9;}
 
+/* HERO — 淺色底（版型不變，只換配色） */
+.hero-light{background:var(--paper);color:var(--ink);}
+.hero-light::before{background:radial-gradient(circle, rgba(198,154,84,0.22) 0%, transparent 70%);}
+.hero-light .kicker{color:#8a6428;font-weight:700;letter-spacing:.2em;}
+.hero-light h1{color:var(--ink);}
+.hero-light p.lede{color:rgba(13,27,36,0.72);}
+.hero-light .btn{background:var(--ink);color:var(--paper);}
+.hero-light .btn:hover{background:var(--ink-2);}
+.hero-light .btn-ghost{background:none;border:1px solid var(--ink);color:var(--ink);}
+.hero-light .btn-ghost:hover{background:none;border-color:#8a6428;color:#8a6428;}
+.hero-light .cred-list li{color:rgba(13,27,36,0.72);}
+.hero-light .cred-list li::before{color:#8a6428;}
+.hero-light .hero-visual{border-color:rgba(13,27,36,0.12);}
+.hero-light .kicker{font-size:15px;}
+.hero-light h1{font-size:56px;line-height:1.2;}
+.hero-light p.lede{font-size:21px;line-height:1.7;max-width:560px;}
+.hero-light .btn{font-size:17px;padding:16px 30px;}
+.hero-light .cred-list li{font-size:16px;}
+@media (max-width: 880px){
+  .hero-light h1{font-size:36px;}
+  .hero-light p.lede{font-size:18px;}
+}
+
 /* SECTION HEADERS */
 .eyebrow{font-size:13.5px;color:var(--brass);margin-bottom:14px;display:block;}
 .sec-head{max-width:640px;margin-bottom:56px;}
