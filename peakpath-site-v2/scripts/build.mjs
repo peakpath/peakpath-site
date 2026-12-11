@@ -51,7 +51,7 @@ copyDir(r("assets"), path.join(OUT, "assets"));
 // 首頁設定：打開網站先進預約表單（/apply/），原本的首頁放在 /about/
 // 之後想改回原本首頁當入口，把 FORM_FIRST 改成 false
 const FORM_FIRST = true;
-for (const f of [FORM_FIRST ? null : "index.html", "blog/index.html", "plans/index.html", "apply/index.html", "apply/thanks.html"]) {
+for (const f of [FORM_FIRST ? null : "index.html", "blog/index.html", "podcast/index.html", "plans/index.html", "apply/index.html", "apply/thanks.html"]) {
   if (!f) continue;
   fs.mkdirSync(path.dirname(path.join(OUT, f)), { recursive: true });
   fs.copyFileSync(r(f), path.join(OUT, f));
@@ -166,7 +166,7 @@ write("assets/posts.js",
 
 // ---------- 4. SEO：sitemap 與 robots ----------
 if (SITE_URL) {
-  const urls = [...(FORM_FIRST ? ["/about/"] : ["/"]), "/blog/index.html", ...(SHOW_PLANS ? ["/plans/index.html"] : []), "/apply/", ...posts.map(p => `/blog/posts/${p.slug}.html`)];
+  const urls = [...(FORM_FIRST ? ["/about/"] : ["/"]), "/blog/index.html", "/podcast/index.html", ...(SHOW_PLANS ? ["/plans/index.html"] : []), "/apply/", ...posts.map(p => `/blog/posts/${p.slug}.html`)];
   write("sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map(u => `  <url><loc>${SITE_URL}${u}</loc></url>`).join("\n") + "\n</urlset>\n");

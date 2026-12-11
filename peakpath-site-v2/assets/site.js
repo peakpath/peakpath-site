@@ -30,7 +30,7 @@ const ENABLE_EN = false;
 const SHARED_I18N = {
   zh: {
     brand_name: "PeakPath Coaching",
-    nav_about: "關於我", nav_pricing: "一對一教練", nav_plans: "訓練課表", nav_blog: "文章",
+    nav_about: "關於我", nav_pricing: "一對一教練", nav_plans: "訓練課表", nav_blog: "文章", nav_podcast: "Podcast",
     nav_services: "企業合作", nav_faq: "常見問題", nav_contact: "聯絡我", nav_cta: "預約諮詢",
     foot_tag: "峰無止境，行者不息。", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "任何運動皆具風險，請依自身健康狀況評估參與；具心血管疾病或傷病未癒者，請先諮詢醫師。",
@@ -42,7 +42,7 @@ const SHARED_I18N = {
   },
   en: {
     brand_name: "PeakPath Coaching",
-    nav_about: "About", nav_pricing: "1:1 Coaching", nav_plans: "Training Plans", nav_blog: "Articles",
+    nav_about: "About", nav_pricing: "1:1 Coaching", nav_plans: "Training Plans", nav_blog: "Articles", nav_podcast: "Podcast",
     nav_services: "Corporate", nav_faq: "FAQ", nav_contact: "Contact", nav_cta: "Book a Call",
     foot_tag: "The peak has no limit. The path never stops.", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "All exercise carries risk. Assess your own health before training; consult a doctor if you have a heart condition or an unhealed injury.",
@@ -59,6 +59,7 @@ function navHref(target) {
   // target: "#about" 之類的首頁區塊，或 "blog" / "plans"
   if (target === "blog") return ROOT + "blog/index.html";
   if (target === "plans") return ROOT + "plans/index.html";
+  if (target === "podcast") return ROOT + "podcast/index.html";
   return (PAGE === "home" ? "" : HOME) + target;
 }
 
@@ -68,6 +69,7 @@ function buildNav() {
     ["#pricing", "nav_pricing", "pricing"],
     ["plans", "nav_plans", "plans"],
     ["blog", "nav_blog", "blog"],
+    ["podcast", "nav_podcast", "podcast"],
     ["#faq", "nav_faq", "faq"]
   ].filter(([t]) => SHOW_PLANS || t !== "plans");
   const links = items.map(([t, k, id]) =>
@@ -112,6 +114,7 @@ function buildFooter() {
         <a href="${navHref("#pricing")}" data-i18n="nav_pricing"></a>
         ${SHOW_PLANS ? `<a href="${navHref("plans")}" data-i18n="nav_plans"></a>` : ""}
         <a href="${navHref("blog")}" data-i18n="nav_blog"></a>
+        <a href="${navHref("podcast")}" data-i18n="nav_podcast"></a>
         <a href="${navHref("#services")}" data-i18n="nav_services"></a>
         <a href="${navHref("#faq")}" data-i18n="nav_faq"></a>
         <a href="${navHref("#contact")}" data-i18n="nav_contact"></a>

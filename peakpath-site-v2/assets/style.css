@@ -519,3 +519,12 @@ nav.open .mobile-menu{display:block;}
   .brand{font-size:16px;white-space:nowrap;}
   .nav-right{gap:10px;}
 }
+
+/* ===== Podcast 頁 ===== */
+.podcast-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:start;}
+.podcast-player iframe{border:0;border-radius:12px;display:block;}
+.podcast-info h2{font-size:28px;margin-bottom:16px;}
+.podcast-info h3{font-size:16px;margin:28px 0 14px;color:var(--paper-dim);font-weight:500;}
+.podcast-info p{font-size:17px;line-height:1.8;color:var(--paper-dim);}
+.podcast-links{display:flex;gap:14px;flex-wrap:wrap;}
+@media (max-width: 880px){ .podcast-grid{grid-template-columns:1fr;gap:32px;} }
