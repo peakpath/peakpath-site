@@ -413,7 +413,7 @@ nav.open .mobile-menu{display:block;}
 .byline{display:flex;align-items:center;gap:12px;font-size:13.5px;color:var(--paper-faint);}
 .byline img{width:38px;height:38px;border-radius:50%;object-fit:cover;}
 .byline strong{color:var(--paper);font-weight:600;display:block;font-size:14px;}
-.article-body{padding:8px 0 40px;font-size:17px;line-height:1.95;color:rgba(234,230,218,0.86);}
+.article-body{padding:8px 0 40px;font-size:17px;line-height:1.95;color:var(--paper);}
 .article-body > * + *{margin-top:1.3em;}
 .article-body h2{font-size:26px;line-height:1.4;margin-top:2.2em;color:var(--paper);}
 .article-body h3{font-size:20px;margin-top:1.8em;color:var(--paper);}
