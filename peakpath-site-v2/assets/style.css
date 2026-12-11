@@ -113,6 +113,15 @@ nav{
 .hero-light .cred-list li{color:rgba(13,27,36,0.72);}
 .hero-light .cred-list li::before{color:#8a6428;}
 .hero-light .hero-visual{border-color:rgba(13,27,36,0.12);}
+.hero-light .kicker{font-size:15px;}
+.hero-light h1{font-size:56px;line-height:1.2;}
+.hero-light p.lede{font-size:21px;line-height:1.7;max-width:560px;}
+.hero-light .btn{font-size:17px;padding:16px 30px;}
+.hero-light .cred-list li{font-size:16px;}
+@media (max-width: 880px){
+  .hero-light h1{font-size:36px;}
+  .hero-light p.lede{font-size:18px;}
+}
 
 /* SECTION HEADERS */
 .eyebrow{font-size:13.5px;color:var(--brass);margin-bottom:14px;display:block;}
