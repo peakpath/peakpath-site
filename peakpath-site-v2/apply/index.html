@@ -37,6 +37,8 @@
     color:var(--paper);font:inherit;font-size:15.5px;padding:12px 14px;transition:border-color .2s;
     color-scheme:dark;
   }
+  .section-light .apply-form input[type=date]{color-scheme:light;
+  }
   .apply-form textarea{min-height:110px;resize:vertical;line-height:1.6;}
   .apply-form input:focus, .apply-form textarea:focus{outline:none;border-color:var(--brass);}
   .choices{display:flex;flex-wrap:wrap;gap:10px;}
@@ -59,6 +61,9 @@
   .submit-row .btn{font-size:16px;padding:14px 32px;}
   .submit-row small{color:var(--paper-faint);font-size:13.5px;}
   .form-error{color:#e39a8a;font-size:14px;display:none;}
+  .section-light .apply-form input[type=text],.section-light .apply-form input[type=email],.section-light .apply-form input[type=tel],
+  .section-light .apply-form input[type=date],.section-light .apply-form textarea,.section-light .choices label,.section-light .terms,.section-light .flow div{background:#f7f4ec;}
+  .section-light .choices label:has(input:checked){background:var(--brass-soft);}
   .hp{position:absolute;left:-9999px;}
   @media (max-width:720px){
     .flow{grid-template-columns:1fr 1fr;}
@@ -69,7 +74,7 @@
 </head>
 <body data-root="../" data-page="apply">
 
-<header class="page-hero section-light">
+<header class="page-hero">
   <div class="wrap" style="position:relative;">
     <span class="eyebrow">預約諮詢</span>
     <h1>打造你的專屬訓練計畫</h1>
@@ -77,7 +82,7 @@
   </div>
 </header>
 
-<section style="padding-top:56px;">
+<section class="section-light" style="padding-top:56px;">
   <div class="wrap">
     <div class="apply-wrap">
 
