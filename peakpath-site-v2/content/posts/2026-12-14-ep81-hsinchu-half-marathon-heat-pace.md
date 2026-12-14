@@ -88,7 +88,7 @@ draft: false
 
 ## 老派課表 vs 科學化訓練
 
-賽前一晚，我到 Justin 的節目《鐵人DNA》當客座主持，訪問台灣長跑前輩峰哥。聽到他們當年練的課表，我只覺得換做是我，跑到一半就吐血了。
+賽前一晚，我到 Justin 的節目《鐵人DNA》當客座主持，訪問台灣長跑前輩豐哥。聽到他們當年練的課表，我只覺得換做是我，跑到一半就吐血了。
 
 > 你說他練錯了嗎？沒有，他是贏家，他當然沒有錯。
 
@@ -98,6 +98,6 @@ draft: false
 
 ## 收聽完整單集
 
-這篇只整理了重點。19K 折返時回頭以為峰哥追上來、結果是另一個人的那段反轉，還是聽我親口講比較好笑。
+這篇只整理了重點。19K 折返時回頭以為豐哥追上來、結果是另一個人的那段反轉，還是聽我親口講比較好笑。
 
 [Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)
