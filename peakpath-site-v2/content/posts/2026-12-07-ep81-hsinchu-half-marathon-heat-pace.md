@@ -3,7 +3,7 @@ title: 同樣 3:40 配速，熱了 6 度差多少？新竹馬總九 1:17:36 的 
 slug: ep81-hsinchu-half-marathon-heat-pace
 subtitle: 《科班普通生》EP81 筆記：兩場半馬、一樣的配速、不一樣的天氣
 category: podcast-notes
-date: 2026-12-14
+date: 2026-12-07
 excerpt: 北港馬 19 度、新竹馬 25 度，同樣 3:40/km，成績只差 30 秒，賽後恢復卻差很多。這篇整理 EP81 的重點：熱天配速怎麼調、被集團拉開怎麼辦、後段腳硬掉怎麼守，以及每天 15 分鐘活動度怎麼做。
 cover: ''
 toc: true

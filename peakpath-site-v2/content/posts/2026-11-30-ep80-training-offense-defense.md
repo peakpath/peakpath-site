@@ -3,7 +3,7 @@ title: 訓練的攻與防：賽前幾週，別再追更快的配速
 slug: ep80-training-offense-defense
 subtitle: 《科班普通生》EP80 筆記：同樣的配速，用更少的生理成本跑完
 category: podcast-notes
-date: 2026-12-14
+date: 2026-11-30
 excerpt: 狀態好的時候，課表配速要不要再快 5 秒？我的答案是不要。這篇整理 EP80 的核心觀念：訓練有「攻」也有「守」，接近比賽時應該從推升體能，轉成在目標配速下用更少的成本跑完。附上賽車手的比喻、怎麼判斷自己有沒有在進步，以及一份 25K 長跑課表。
 cover: ''
 toc: true

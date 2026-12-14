@@ -3,7 +3,7 @@ title: 隔了 12 年回家鄉跑北港馬：1:17:02 追平 PB，和我現在的�
 slug: ep79-beigang-half-marathon-pb
 subtitle: 《科班普通生》EP79 筆記：從沒有晶片的年代，到第四名完賽
 category: podcast-notes
-date: 2026-12-14
+date: 2026-11-23
 excerpt: 北港是我的家鄉，上一次跑北港馬已經是 2014 年。這次以 1:17:02 追平個人最佳、總排第四。這篇整理 EP79 的重點：比賽怎麼跑、補給和一次性手套的小技巧，以及我現在怎麼安排游泳、騎車、跑步與活動度。
 cover: ''
 toc: true
