@@ -17,7 +17,8 @@ const CATEGORIES = [
   { id: "gear", zh: "器材與數據", en: "Gear & Data" },
   { id: "racing", zh: "賽事記錄", en: "Race Reports" },
   { id: "training-log", zh: "訓練記錄", en: "Training Log" },
-  { id: "training", zh: "訓練知識", en: "Training" }
+  { id: "training", zh: "訓練知識", en: "Training" },
+  { id: "podcast-notes", zh: "PODCAST 筆記", en: "Podcast Notes" }
 ];
 
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

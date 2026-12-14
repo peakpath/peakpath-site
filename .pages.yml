@@ -51,6 +51,8 @@ content:
               label: 訓練記錄
             - value: training
               label: 訓練知識
+            - value: podcast-notes
+              label: PODCAST 筆記
       - name: date
         label: 發布日期
         type: date
