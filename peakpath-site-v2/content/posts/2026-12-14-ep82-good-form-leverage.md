@@ -70,10 +70,6 @@ draft: false
 
 **手套。** 15 度以下又下雨，手套幾乎是必備，因為手指冰冷會讓你連打開能量膠都很困難。10 度以上，我會用速食店那種一次性黑色手套，便宜、輕、相對防水，跑熱了就丟；如果接近 0 到 5 度，就換成刷毛保暖手套。
 
-## 給想自己練的跑者
-
-如果你剛開始跑步，還不需要私人教練每天幫你調整，只想要一份有計畫的課表，我最近在 TrainingPeaks 上做了包套訓練計畫：半馬（初階、中階）、10K、5K、3K，8 到 12 週，每週大約跑 3 到 4 次，強度依你的能力設定，可以直接同步到手錶。詳細內容在[訓練課表](/plans/)頁面。
-
 ## 收聽完整單集
 
 [Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)
