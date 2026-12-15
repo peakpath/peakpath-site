@@ -30,7 +30,7 @@ const ENABLE_EN = false;
 const SHARED_I18N = {
   zh: {
     brand_name: "PeakPath Coaching",
-    nav_about: "關於我", nav_pricing: "一對一教練", nav_plans: "訓練課表", nav_blog: "文章", nav_podcast: "Podcast",
+    nav_about: "關於我", nav_pricing: "一對一教練", nav_plans: "訓練課表", nav_blog: "PODCAST 筆記", nav_podcast: "Podcast",
     nav_services: "企業合作", nav_faq: "常見問題", nav_contact: "聯絡我", nav_cta: "預約諮詢",
     foot_tag: "峰無止境，行者不息。", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "任何運動皆具風險，請依自身健康狀況評估參與；具心血管疾病或傷病未癒者，請先諮詢醫師。",
@@ -42,7 +42,7 @@ const SHARED_I18N = {
   },
   en: {
     brand_name: "PeakPath Coaching",
-    nav_about: "About", nav_pricing: "1:1 Coaching", nav_plans: "Training Plans", nav_blog: "Articles", nav_podcast: "Podcast",
+    nav_about: "About", nav_pricing: "1:1 Coaching", nav_plans: "Training Plans", nav_blog: "Podcast Notes", nav_podcast: "Podcast",
     nav_services: "Corporate", nav_faq: "FAQ", nav_contact: "Contact", nav_cta: "Book a Call",
     foot_tag: "The peak has no limit. The path never stops.", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "All exercise carries risk. Assess your own health before training; consult a doctor if you have a heart condition or an unhealed injury.",
@@ -220,7 +220,9 @@ function renderPostCards(el, { limit = 3, exclude = null, preferCategory = null 
   el.innerHTML = list.map(postCard).join("");
 }
 
-let ACTIVE_CAT = "all";
+// 文章頁預設只顯示 PODCAST 筆記；其他分類的舊文章點分類仍可看到
+const DEFAULT_CAT = "podcast-notes";
+let ACTIVE_CAT = DEFAULT_CAT;
 function renderBlogIndex() {
   const listEl = document.getElementById("post-list");
   const filterEl = document.getElementById("filter-row");
@@ -234,7 +236,7 @@ function renderBlogIndex() {
   }).join("");
   filterEl.querySelectorAll(".chip").forEach(b => b.onclick = () => {
     ACTIVE_CAT = b.dataset.cat;
-    try { history.replaceState(null, "", ACTIVE_CAT === "all" ? location.pathname : "?cat=" + ACTIVE_CAT); } catch (e) {}
+    try { history.replaceState(null, "", ACTIVE_CAT === DEFAULT_CAT ? location.pathname : "?cat=" + ACTIVE_CAT); } catch (e) {}
     renderBlogIndex();
   });
   const shown = ACTIVE_CAT === "all" ? posts : posts.filter(p => p.category === ACTIVE_CAT);
@@ -320,7 +322,7 @@ function renderDynamic() {
   applyLinks();
   renderBlogIndex();
   renderArticleMeta();
-  renderPostCards(document.getElementById("latest-posts"), { limit: 3 });
+  renderPostCards(document.getElementById("latest-posts"), { limit: 3, preferCategory: "podcast-notes" });
   renderPlans(document.getElementById("plans-list"), { full: true });
   renderPlans(document.getElementById("plans-teaser"), { full: false, limit: 2 });
 }
