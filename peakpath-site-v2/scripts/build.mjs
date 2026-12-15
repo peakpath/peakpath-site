@@ -1,6 +1,6 @@
 // =========================================================
 // PeakPath 網站建置腳本
-// Netlify 每次偵測到 GitHub 有更新時會自動執行：npm run build
+// Cloudflare Pages 每次偵測到 GitHub 有更新時會自動執行：npm run build
 // 讀取 content/ 裡的文章、課表、網站設定 → 產生完整網站到 dist/
 // 一般情況下不需要修改這個檔案。
 // =========================================================
@@ -65,7 +65,8 @@ if (FORM_FIRST) {
     .replace(/(href|src|content)="(assets|blog|plans|apply)\//g, '$1="../$2/');
   write("about/index.html", home);
   write("index.html", '<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=/apply/"><link rel="canonical" href="/apply/"><title>峰行訓練｜PeakPath Coaching</title></head><body><a href="/apply/">前往預約諮詢</a></body></html>\n');
-  redirects.push("/  /apply/  302!", "/index.html  /apply/  302!");
+  // Cloudflare Pages 的轉址一律優先於檔案，不需要（也不支援）Netlify 的「!」
+  redirects.push("/  /apply/  302", "/index.html  /apply/  302");
 }
 
 // ---------- 1. 網站設定 ----------
@@ -79,7 +80,7 @@ if (!SHOW_PLANS) {
   console.log("  (訓練課表未開放，略過課表頁)");
 }
 // 原 Podcast 節目頁已併入 PODCAST 筆記（文章頁）
-redirects.push("/podcast  /blog/index.html  301", "/podcast/*  /blog/index.html  301");
+redirects.push("/podcast  /blog/  301", "/podcast/*  /blog/  301");
 if (redirects.length) write("_redirects", redirects.join("\n") + "\n");
 write("assets/settings.js", `window.SITE_SETTINGS = ${JSON.stringify(settings, null, 2)};\n`);
 
