@@ -59,7 +59,6 @@ function navHref(target) {
   // target: "#about" 之類的首頁區塊，或 "blog" / "plans"
   if (target === "blog") return ROOT + "blog/index.html";
   if (target === "plans") return ROOT + "plans/index.html";
-  if (target === "podcast") return ROOT + "podcast/index.html";
   return (PAGE === "home" ? "" : HOME) + target;
 }
 
@@ -69,7 +68,6 @@ function buildNav() {
     ["#pricing", "nav_pricing", "pricing"],
     ["plans", "nav_plans", "plans"],
     ["blog", "nav_blog", "blog"],
-    ["podcast", "nav_podcast", "podcast"],
     ["#faq", "nav_faq", "faq"]
   ].filter(([t]) => SHOW_PLANS || t !== "plans");
   const links = items.map(([t, k, id]) =>
@@ -114,7 +112,6 @@ function buildFooter() {
         <a href="${navHref("#pricing")}" data-i18n="nav_pricing"></a>
         ${SHOW_PLANS ? `<a href="${navHref("plans")}" data-i18n="nav_plans"></a>` : ""}
         <a href="${navHref("blog")}" data-i18n="nav_blog"></a>
-        <a href="${navHref("podcast")}" data-i18n="nav_podcast"></a>
         <a href="${navHref("#services")}" data-i18n="nav_services"></a>
         <a href="${navHref("#faq")}" data-i18n="nav_faq"></a>
         <a href="${navHref("#contact")}" data-i18n="nav_contact"></a>
