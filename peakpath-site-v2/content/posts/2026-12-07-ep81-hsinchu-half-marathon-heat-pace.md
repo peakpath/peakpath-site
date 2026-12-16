@@ -3,6 +3,7 @@ title: 你的比賽配速，要加上溫度
 slug: ep81-hsinchu-half-marathon-heat-pace
 subtitle: 《科班普通生》EP81 筆記：同樣 3:40 配速、相差 6 度的兩場半馬，教我的熱天比賽與恢復
 category: podcast-notes
+topic: racing-pacing
 date: 2026-12-07
 excerpt: 北港馬 19 度、新竹馬 25 度，兩場都跑 3:40/km，成績只差 30 秒，賽後恢復卻差很多。這篇從 EP81 延伸：怎麼把溫度放進配速計畫、熱天比賽中怎麼判斷要不要跟、後段怎麼守，以及賽後怎麼恢復。
 cover: ''

@@ -3,6 +3,7 @@ title: 練得更少，成績反而更好：我為什麼相信週期化訓練
 slug: ep74-sports-class-memoir
 subtitle: 《科班普通生》EP74 筆記：從體育班的團練，到科學化、個別化的課表
 category: podcast-notes
+topic: training-methods
 date: 2026-09-21
 excerpt: 高中體育班三年，我每天練很久，田徑卻沒有任何成績。大學遇到一位用週期化方式排課的教練，練得比以前少，卻每場都破個人最佳。這篇從 EP74 延伸：長時間團練的問題、週期化與個別化訓練的核心觀念，以及怎麼用在自己的訓練上。
 cover: ''

@@ -3,6 +3,7 @@ title: 自律不等於鋼鐵紀律：怎麼安排一個能長期執行的訓練�
 slug: ep68-training-aesthetics
 subtitle: 《科班普通生》EP68 筆記：彈性調整訓練時間、保護睡眠，以及課表被打亂時要不要補
 category: podcast-notes
+topic: mindset-development
 date: 2026-08-10
 excerpt: 一定要每天 6 點起床訓練才叫自律嗎？我用固定作息練了五六年，也用彈性調整練了五六年。這篇從 EP68 延伸：兩種模式的優缺點、為什麼睡眠比任何恢復產品都重要、前後一小時的彈性原則，以及工作時間不固定時課表怎麼排。
 cover: ''

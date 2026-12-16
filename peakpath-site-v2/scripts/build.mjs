@@ -102,6 +102,24 @@ const plans = rawPlans.filter(p => !p.hidden).map((p, i) => ({
 }));
 write("assets/plans.js", `window.PLANS = ${JSON.stringify(plans, null, 2)};\n`);
 
+// PODCAST 筆記的主題：content/topics/ 每個檔案一個主題（在 Pages CMS「PODCAST 筆記主題」新增）
+const topicsDir = r("content/topics");
+const TOPICS = (fs.existsSync(topicsDir) ? fs.readdirSync(topicsDir).filter(f => f.endsWith(".md")) : [])
+  .map(f => {
+    const { data } = matter(fs.readFileSync(path.join(topicsDir, f), "utf8"));
+    return { id: slugify(data.slug) || slugify(f), zh: data.title || f, en: data.title_en || data.title || f, order: Number(data.order) || 99 };
+  })
+  .sort((a, b) => a.order - b.order || a.zh.localeCompare(b.zh))
+  .map(({ id, zh, en }) => ({ id, zh, en }));
+// 文章裡的主題可能存成 id、檔案路徑或中文名稱，統一轉成 id
+const topicId = v => {
+  if (!v) return "";
+  const s = String(v).trim();
+  const base = slugify(path.basename(s).replace(/\.md$/, ""));
+  const hit = TOPICS.find(t => t.id === s || t.id === base || t.zh === s);
+  return hit ? hit.id : "";
+};
+
 // ---------- 3. 文章 ----------
 const tpl = fs.readFileSync(r("templates/post.html"), "utf8");
 const postsDir = r("content/posts");
@@ -116,6 +134,7 @@ for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f =
   if (data.draft) { console.log("  (草稿，略過) " + file); continue; }
   if (!data.title) { console.warn("  ⚠ 沒有標題，略過 " + file); continue; }
 
+  if (data.category === "podcast-notes" && !topicId(data.topic)) console.warn("  ⚠ PODCAST 筆記沒有選主題：" + file);
   let slug = slugify(data.slug) || slugify(file);
   while (seen.has(slug)) slug += "-2";
   seen.add(slug);
@@ -157,6 +176,7 @@ for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f =
   posts.push({
     slug,
     category: CATEGORIES.some(c => c.id === data.category) ? data.category : "training",
+    topic: topicId(data.topic),
     date,
     title: data.title,
     subtitle: data.subtitle || "",
@@ -166,7 +186,7 @@ for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f =
 }
 posts.sort((a, b) => b.date.localeCompare(a.date));
 write("assets/posts.js",
-  `window.CATEGORIES = ${JSON.stringify(CATEGORIES, null, 2)};\nwindow.POSTS = ${JSON.stringify(posts, null, 2)};\n`);
+  `window.CATEGORIES = ${JSON.stringify(CATEGORIES, null, 2)};\nwindow.TOPICS = ${JSON.stringify(TOPICS, null, 2)};\nwindow.POSTS = ${JSON.stringify(posts, null, 2)};\n`);
 
 // ---------- 4. SEO：sitemap 與 robots ----------
 if (SITE_URL) {

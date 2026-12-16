@@ -3,6 +3,7 @@ title: 頂尖選手吃什麼？沒有標準答案，但有共同原則
 slug: ep64-what-pros-eat
 subtitle: 《科班普通生》EP64 筆記：從職業選手的飲食影片，整理耐力運動員可以參考的吃法
 category: podcast-notes
+topic: nutrition-recovery
 date: 2026-07-13
 excerpt: 有人吃素，有人大口吃肉；有人狂喝咖啡，有人只喝低咖啡因；有人天天吃自己做的披薩。看了很多職業選手的飲食影片，我發現沒有一個最佳解。這篇從 EP64 延伸：頂尖選手飲食的差異與共通點，以及一般耐力運動員可以怎麼找到自己的吃法。
 cover: ''

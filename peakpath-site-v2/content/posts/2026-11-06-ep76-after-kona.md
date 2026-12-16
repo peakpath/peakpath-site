@@ -3,6 +3,7 @@ title: 226 之後怎麼恢復，下一個週期怎麼開始
 slug: ep76-after-kona
 subtitle: 《科班普通生》EP76 筆記：大賽後的身體訊號、冷卻期，以及用一堂閾值課重新出發
 category: podcast-notes
+topic: nutrition-recovery
 date: 2026-11-06
 excerpt: 比完 Kona 後，我經歷了免疫力下降、能量低迷、腦袋變慢的一個月。這篇從 EP76 延伸：大賽後該預期哪些身體訊號、冷卻期怎麼過，以及下一個週期怎麼用一堂閾值課當基準、怎麼把重訓和舊傷處理放進來。
 cover: ''

@@ -14,7 +14,7 @@ content:
     filename: "{year}-{month}-{day}-{fields.slug}.md"
     format: yaml-frontmatter
     view:
-      fields: [title, category, date, draft]
+      fields: [title, category, topic, date, draft]
       primary: title
       sort: [date]
       default:
@@ -53,6 +53,14 @@ content:
               label: 訓練知識
             - value: podcast-notes
               label: PODCAST 筆記
+      - name: topic
+        label: 主題（PODCAST 筆記用）
+        description: 分類選 PODCAST 筆記時請選一個主題，讀者可以在筆記列表用主題篩選。想要新主題，到左邊「PODCAST 筆記主題」新增。
+        type: reference
+        options:
+          collection: topics
+          label: "{title}"
+          search: title
       - name: date
         label: 發布日期
         type: date
@@ -77,6 +85,41 @@ content:
       - name: body
         label: 內文
         type: rich-text
+
+  # ---------------- PODCAST 筆記主題 ----------------
+  - name: topics
+    label: PODCAST 筆記主題
+    type: collection
+    path: peakpath-site-v2/content/topics
+    filename: "{fields.slug}.md"
+    format: yaml-frontmatter
+    view:
+      fields: [title, order]
+      primary: title
+      sort: [order]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: 主題名稱
+        type: string
+        required: true
+      - name: slug
+        label: 網址名稱（英文小寫、用 - 連接）
+        description: 例如 strength-training，會用在篩選網址。建立後請不要再改，否則已經選這個主題的文章會失去主題。
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+          message: 只能用英文小寫、數字和 -，例如 strength-training
+      - name: title_en
+        label: 主題名稱（英文）
+        type: string
+      - name: order
+        label: 排序（數字小的排前面）
+        type: number
+        default: 99
 
   # ---------------- 訓練課表 ----------------
   - name: plans

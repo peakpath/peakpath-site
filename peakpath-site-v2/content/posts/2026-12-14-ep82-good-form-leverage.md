@@ -3,6 +3,7 @@ title: 賽季密集期，該練的是狀態而不是體能
 slug: ep82-good-form-leverage
 subtitle: 《科班普通生》EP82 筆記：用槓桿原理理解「好的狀態」，以及怎麼在比賽前把它練出來
 category: podcast-notes
+topic: training-methods
 date: 2026-12-14
 excerpt: 兩場比賽只隔兩週時，體能已經來不及再往上推，真正能拉開差距的是狀態。這篇從 EP82 延伸：好的狀態是什麼、由哪些細節組成、生病時怎麼取捨，以及濕冷天比賽前要準備什麼。
 cover: ''

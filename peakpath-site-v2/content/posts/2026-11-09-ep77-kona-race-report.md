@@ -3,6 +3,7 @@ title: 從 Kona 學到的 226 比賽準備：器材檢查、補給節奏與賽�
 slug: ep77-kona-race-report
 subtitle: 《科班普通生》EP77 筆記：變速失靈、螺絲鬆脫、36K 崩潰，那些可以提前避免的事
 category: podcast-notes
+topic: racing-pacing
 date: 2026-11-09
 excerpt: 我在 Kona 用 10 小時 11 分完賽，比個人最佳慢一小時。騎車段遇到水壺鬆脫、電子變速失靈、休息把螺絲鬆掉，跑步在 36K 後崩潰。這篇從 EP77 延伸：226 賽前的器材檢查清單、跑步段的補給節奏，以及長途比賽怎麼安排抵達時間。
 cover: ''

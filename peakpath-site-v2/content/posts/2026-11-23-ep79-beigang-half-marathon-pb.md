@@ -3,6 +3,7 @@ title: 已經有耐力底子，半馬要怎麼準備？
 slug: ep79-beigang-half-marathon-pb
 subtitle: 《科班普通生》EP79 筆記：北港馬 1:17:02 追平 PB 背後的訓練安排、補給判斷與比賽裝備
 category: podcast-notes
+topic: racing-pacing
 date: 2026-11-23
 excerpt: KONA 後休息將近一個月，回來練不到兩個月，北港馬跑出 1:17:02 追平個人最佳。這篇從 EP79 延伸：有耐力底子的人準備半馬該練什麼、涼天半馬的補給怎麼判斷，以及 20 度左右比賽的手部保暖技巧。
 cover: ''

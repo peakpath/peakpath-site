@@ -34,7 +34,7 @@ const SHARED_I18N = {
     nav_services: "企業合作", nav_faq: "常見問題", nav_contact: "聯絡我", nav_cta: "預約諮詢",
     foot_tag: "峰無止境，行者不息。", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "任何運動皆具風險，請依自身健康狀況評估參與；具心血管疾病或傷病未癒者，請先諮詢醫師。",
-    read_more: "閱讀全文 →", all: "全部", no_posts: "這個分類還沒有文章，敬請期待。",
+    read_more: "閱讀全文 →", all_topics: "全部主題", all: "全部", no_posts: "這個分類還沒有文章，敬請期待。",
     zh_only: "",
     sub_h: "不錯過每一篇新文章",
     sub_p: "加入 LINE 官方帳號，有新文章、新課表上架時我會第一時間通知你。訓練知識、比賽紀錄、數據分析，一次掌握。",
@@ -46,7 +46,7 @@ const SHARED_I18N = {
     nav_services: "Corporate", nav_faq: "FAQ", nav_contact: "Contact", nav_cta: "Book a Call",
     foot_tag: "The peak has no limit. The path never stops.", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "All exercise carries risk. Assess your own health before training; consult a doctor if you have a heart condition or an unhealed injury.",
-    read_more: "Read article →", all: "All", no_posts: "No articles in this category yet — stay tuned.",
+    read_more: "Read article →", all: "All", all_topics: "All topics", no_posts: "No articles in this category yet — stay tuned.",
     zh_only: "Articles are currently published in Chinese.",
     sub_h: "Never miss a new article",
     sub_p: "Join my LINE Official Account and I'll let you know whenever a new article or training plan goes live.",
@@ -173,6 +173,14 @@ function catName(id) {
   const c = (window.CATEGORIES || []).find(c => c.id === id);
   return c ? (CURRENT_LANG === "en" ? c.en : c.zh) : id;
 }
+function topicName(id) {
+  const c = (window.TOPICS || []).find(c => c.id === id);
+  return c ? (CURRENT_LANG === "en" ? c.en : c.zh) : "";
+}
+// 卡片上的分類標籤：PODCAST 筆記有主題時顯示「PODCAST 筆記 · 主題」
+function postLabel(p) {
+  return catName(p.category) + (p.topic ? " · " + topicName(p.topic) : "");
+}
 function fmtDate(d) {
   const [y, m, day] = d.split("-").map(Number);
   if (CURRENT_LANG === "en") {
@@ -188,7 +196,7 @@ function postUrl(p) { return ROOT + "blog/posts/" + p.slug + ".html"; }
 // 列表樣式（文章頁）
 function postRow(p) {
   return `<a class="post-card" href="${postUrl(p)}">
-    <div class="post-meta"><span class="post-cat">${catName(p.category)}</span><span>${fmtDate(p.date)}</span></div>
+    <div class="post-meta"><span class="post-cat">${p.topic ? topicName(p.topic) : catName(p.category)}</span><span>${fmtDate(p.date)}</span></div>
     <div>
       <div class="post-title">${p.title}</div>
       ${p.subtitle ? `<div class="post-sub">${p.subtitle}</div>` : ""}
@@ -199,7 +207,7 @@ function postRow(p) {
 // 卡片樣式（首頁、相關文章）
 function postCard(p) {
   return `<a class="teaser-card" href="${postUrl(p)}">
-    <span class="post-cat">${catName(p.category)} · ${fmtDate(p.date)}</span>
+    <span class="post-cat">${postLabel(p)} · ${fmtDate(p.date)}</span>
     <div class="post-title">${p.title}</div>
     <div class="post-excerpt">${p.excerpt}</div>
     <div class="post-read" style="margin-top:auto;">${t("read_more")}</div></a>`;
@@ -220,9 +228,15 @@ function renderPostCards(el, { limit = 3, exclude = null, preferCategory = null 
 // 文章頁預設只顯示 PODCAST 筆記；其他分類的舊文章點分類仍可看到
 const DEFAULT_CAT = "podcast-notes";
 let ACTIVE_CAT = DEFAULT_CAT;
+let ACTIVE_TOPIC = "all";
+function blogQuery() {
+  if (ACTIVE_CAT === DEFAULT_CAT) return ACTIVE_TOPIC === "all" ? location.pathname : "?topic=" + ACTIVE_TOPIC;
+  return "?cat=" + ACTIVE_CAT;
+}
 function renderBlogIndex() {
   const listEl = document.getElementById("post-list");
   const filterEl = document.getElementById("filter-row");
+  const topicEl = document.getElementById("topic-row");
   if (!listEl) return;
   const posts = sortedPosts();
   const cats = [{ id: "all" }].concat(window.CATEGORIES || []);
@@ -233,10 +247,33 @@ function renderBlogIndex() {
   }).join("");
   filterEl.querySelectorAll(".chip").forEach(b => b.onclick = () => {
     ACTIVE_CAT = b.dataset.cat;
-    try { history.replaceState(null, "", ACTIVE_CAT === DEFAULT_CAT ? location.pathname : "?cat=" + ACTIVE_CAT); } catch (e) {}
+    ACTIVE_TOPIC = "all";
+    try { history.replaceState(null, "", blogQuery()); } catch (e) {}
     renderBlogIndex();
   });
-  const shown = ACTIVE_CAT === "all" ? posts : posts.filter(p => p.category === ACTIVE_CAT);
+  let shown = ACTIVE_CAT === "all" ? posts : posts.filter(p => p.category === ACTIVE_CAT);
+  // PODCAST 筆記底下再用主題篩選
+  if (topicEl) {
+    const topics = (window.TOPICS || []).filter(tp => shown.some(p => p.topic === tp.id));
+    if (ACTIVE_CAT === "podcast-notes" && topics.length) {
+      const inCat = shown;
+      topicEl.hidden = false;
+      topicEl.innerHTML = [{ id: "all" }].concat(topics).map(tp => {
+        const n = tp.id === "all" ? inCat.length : inCat.filter(p => p.topic === tp.id).length;
+        const label = tp.id === "all" ? t("all_topics") : topicName(tp.id);
+        return `<button class="chip chip-topic ${ACTIVE_TOPIC === tp.id ? "active" : ""}" data-topic="${tp.id}">${label} <span style="opacity:.6">${n}</span></button>`;
+      }).join("");
+      topicEl.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+        ACTIVE_TOPIC = b.dataset.topic;
+        try { history.replaceState(null, "", blogQuery()); } catch (e) {}
+        renderBlogIndex();
+      });
+      if (ACTIVE_TOPIC !== "all") shown = shown.filter(p => p.topic === ACTIVE_TOPIC);
+    } else {
+      topicEl.hidden = true;
+      topicEl.innerHTML = "";
+    }
+  }
   listEl.innerHTML = shown.length ? shown.map(postRow).join("") : `<p class="empty-note">${t("no_posts")}</p>`;
 }
 
@@ -247,7 +284,9 @@ function renderArticleMeta() {
   const p = (window.POSTS || []).find(x => x.slug === slug);
   if (!p) return;
   const set = (id, v) => { const e = document.getElementById(id); if (e) e.innerHTML = v; };
-  set("a-cat", `<a href="${ROOT}blog/index.html?cat=${p.category}">${catName(p.category)}</a>`);
+  const catLink = p.category === DEFAULT_CAT ? `${ROOT}blog/index.html` : `${ROOT}blog/index.html?cat=${p.category}`;
+  set("a-cat", `<a href="${catLink}">${catName(p.category)}</a>` +
+    (p.topic ? ` ／ <a href="${ROOT}blog/index.html?topic=${p.topic}">${topicName(p.topic)}</a>` : ""));
   set("a-date", fmtDate(p.date));
   renderPostCards(document.getElementById("related-list"), { limit: 3, exclude: slug, preferCategory: p.category });
 }
@@ -326,6 +365,11 @@ function renderDynamic() {
 buildNav();
 buildFooter();
 if (!SHOW_PLANS) document.querySelectorAll("[data-plans-only]").forEach(el => el.remove());
-try { const c = new URLSearchParams(location.search).get("cat"); if (c) ACTIVE_CAT = c; } catch (e) {}
+try {
+  const q = new URLSearchParams(location.search);
+  const c = q.get("cat"), tp = q.get("topic");
+  if (c) ACTIVE_CAT = c;
+  if (tp) { ACTIVE_CAT = DEFAULT_CAT; ACTIVE_TOPIC = tp; }
+} catch (e) {}
 document.addEventListener("langchange", renderDynamic);
 setLang(savedLang());

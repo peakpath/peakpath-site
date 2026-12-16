@@ -3,6 +3,7 @@ title: 長爬坡怎麼配瓦數：從西進武嶺 3 小時個人計時學到的�
 slug: ep67-wuling-itt-pacing
 subtitle: 《科班普通生》EP67 筆記：分段配瓦、AP 與 NP 的意義、自主練車的補給計算，以及短距離比賽後的疲勞
 category: podcast-notes
+topic: racing-pacing
 date: 2026-08-03
 excerpt: 我自己獨推西進武嶺，用 3 小時 00 分 01 秒完成，平均功率 243 瓦、NP 247 瓦。這篇從 EP67 延伸：長爬坡怎麼分段配瓦、AP 和 NP 接近代表什麼、三小時沒有補給車時要帶多少水和碳水，以及為什麼短短的田徑賽也會讓人累好幾天。
 cover: ''

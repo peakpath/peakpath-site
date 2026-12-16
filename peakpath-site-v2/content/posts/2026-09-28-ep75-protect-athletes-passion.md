@@ -3,6 +3,7 @@ title: 226 賽前最大量的一週怎麼練：關鍵課表與減量的彈性
 slug: ep75-protect-athletes-passion
 subtitle: 《科班普通生》EP75 筆記：一週 21 小時、back-to-back 大週末，以及為什麼長期進步要循序漸進
 category: podcast-notes
+topic: training-methods
 date: 2026-09-28
 excerpt: Kona 出發前最大量的一週，我練了 21 小時多、TSS 約 1200。這篇從 EP75 延伸：賽前大週末的兩堂關鍵課怎麼設計、配速上限和比賽目標的差別、有長途移動時減量怎麼調整，以及為什麼訓練量要循序漸進地往上疊。
 cover: ''
