@@ -1,6 +1,6 @@
 ---
-title: 個人比賽記錄
+title: 個人實戰
 slug: racing-pacing
-title_en: Race Reports
+title_en: In the Arena
 order: 2
 ---
