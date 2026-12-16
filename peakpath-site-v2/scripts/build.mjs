@@ -14,7 +14,7 @@ const OUT = path.join(ROOT, "dist");
 const r = (...p) => path.join(ROOT, ...p);
 
 const CATEGORIES = [
-  { id: "podcast-notes", zh: "PODCAST 筆記", en: "Podcast Notes" },
+  { id: "podcast-notes", zh: "每週文章", en: "Weekly Articles" },
   { id: "gear", zh: "器材與數據", en: "Gear & Data" },
   { id: "racing", zh: "賽事記錄", en: "Race Reports" },
   { id: "training-log", zh: "訓練記錄", en: "Training Log" },
@@ -52,7 +52,7 @@ copyDir(r("assets"), path.join(OUT, "assets"));
 // 首頁設定：打開網站先進預約表單（/apply/），原本的首頁放在 /about/
 // 之後想改回原本首頁當入口，把 FORM_FIRST 改成 false
 const FORM_FIRST = true;
-for (const f of [FORM_FIRST ? null : "index.html", "blog/index.html", "plans/index.html", "apply/index.html", "apply/thanks.html", "404.html"]) {
+for (const f of [FORM_FIRST ? null : "index.html", "blog/index.html", "podcast/index.html", "plans/index.html", "apply/index.html", "apply/thanks.html", "404.html"]) {
   if (!f) continue;
   fs.mkdirSync(path.dirname(path.join(OUT, f)), { recursive: true });
   fs.copyFileSync(r(f), path.join(OUT, f));
@@ -79,8 +79,6 @@ if (!SHOW_PLANS) {
   redirects.push(`/plans  ${FORM_FIRST ? "/about/" : "/"}  302`, `/plans/*  ${FORM_FIRST ? "/about/" : "/"}  302`);
   console.log("  (訓練課表未開放，略過課表頁)");
 }
-// 原 Podcast 節目頁已併入 PODCAST 筆記（文章頁）
-redirects.push("/podcast  /blog/  301", "/podcast/*  /blog/  301");
 if (redirects.length) write("_redirects", redirects.join("\n") + "\n");
 write("assets/settings.js", `window.SITE_SETTINGS = ${JSON.stringify(settings, null, 2)};\n`);
 
@@ -134,7 +132,7 @@ for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f =
   if (data.draft) { console.log("  (草稿，略過) " + file); continue; }
   if (!data.title) { console.warn("  ⚠ 沒有標題，略過 " + file); continue; }
 
-  if (data.category === "podcast-notes" && !topicId(data.topic)) console.warn("  ⚠ PODCAST 筆記沒有選主題：" + file);
+  if (data.category === "podcast-notes" && !topicId(data.topic)) console.warn("  ⚠ 文章沒有選主題：" + file);
   let slug = slugify(data.slug) || slugify(file);
   while (seen.has(slug)) slug += "-2";
   seen.add(slug);
@@ -190,7 +188,7 @@ write("assets/posts.js",
 
 // ---------- 4. SEO：sitemap 與 robots ----------
 if (SITE_URL) {
-  const urls = [...(FORM_FIRST ? ["/about/"] : ["/"]), "/blog/index.html", ...(SHOW_PLANS ? ["/plans/index.html"] : []), "/apply/", ...posts.map(p => `/blog/posts/${p.slug}.html`)];
+  const urls = [...(FORM_FIRST ? ["/about/"] : ["/"]), "/blog/index.html", "/podcast/index.html", ...(SHOW_PLANS ? ["/plans/index.html"] : []), "/apply/", ...posts.map(p => `/blog/posts/${p.slug}.html`)];
   write("sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map(u => `  <url><loc>${SITE_URL}${u}</loc></url>`).join("\n") + "\n</urlset>\n");

@@ -1,17 +1,15 @@
 ---
 title: 已經有耐力底子，半馬要怎麼準備？
 slug: ep79-beigang-half-marathon-pb
-subtitle: 《科班普通生》EP79 筆記：北港馬 1:17:02 追平 PB 背後的訓練安排、補給判斷與比賽裝備
+subtitle: 北港馬 1:17:02 追平 PB 背後的訓練安排、補給判斷與比賽裝備
 category: podcast-notes
 topic: racing-pacing
 date: 2026-11-23
-excerpt: KONA 後休息將近一個月，回來練不到兩個月，北港馬跑出 1:17:02 追平個人最佳。這篇從 EP79 延伸：有耐力底子的人準備半馬該練什麼、涼天半馬的補給怎麼判斷，以及 20 度左右比賽的手部保暖技巧。
+excerpt: KONA 後休息將近一個月，回來練不到兩個月，北港馬跑出 1:17:02 追平個人最佳。這篇會談到：有耐力底子的人準備半馬該練什麼、涼天半馬的補給怎麼判斷，以及 20 度左右比賽的手部保暖技巧。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP79〈北港媽祖盃馬拉松〉。收聽連結在文末。</div>
-
 KONA 之後我休息了將近一個月，回來的訓練也沒有賽前那麼充足，本來以為北港馬會跑慢一點。結果跑出 **1:17:02**，追平個人最佳，總排第四。
 
 這篇整理的是這段時間我怎麼準備半馬，以及比賽當天幾個可以直接拿去用的判斷。
@@ -65,7 +63,3 @@ KONA 之後我休息了將近一個月，回來的訓練也沒有賽前那麼充
 20 度左右手會有點冰，但又沒冷到需要保暖手套。一次性手套比保暖手套更輕，跑熱了直接丟進補給站的垃圾桶就好。手部保暖、核心散熱，是比賽時最理想的狀態。
 
 如果天氣在 15 到 20 度之間，不確定要不要戴手套，這是一個幾乎沒有成本的選擇。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

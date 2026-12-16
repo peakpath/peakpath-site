@@ -1,17 +1,15 @@
 ---
 title: 訓練的攻與防：賽前幾週，別再追更快的配速
 slug: ep80-training-offense-defense
-subtitle: 《科班普通生》EP80 筆記：同樣的配速，用更少的生理成本跑完
+subtitle: 同樣的配速，用更少的生理成本跑完
 category: podcast-notes
 topic: training-methods
 date: 2026-11-30
-excerpt: 狀態好的時候，課表配速要不要再快 5 秒？我的答案是不要。這篇從 EP80 延伸：訓練有攻也有守，接近比賽時該從推升體能，轉成在目標配速下用更少的成本跑完。怎麼判斷自己守得好、怎麼調整訓練，以及一份 25K 長跑課表。
+excerpt: 狀態好的時候，課表配速要不要再快 5 秒？我的答案是不要。這篇會談到：訓練有攻也有守，接近比賽時該從推升體能，轉成在目標配速下用更少的成本跑完。怎麼判斷自己守得好、怎麼調整訓練，以及一份 25K 長跑課表。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP80〈訓練的攻與防〉。收聽連結在文末。</div>
-
 跑班的學生問我：「閾值配速是多少，半馬配速該加多少才剛好？」
 
 以我自己為例，我的閾值設在 **3:40/km**，照理說這是全力大約 30 到 60 分鐘的配速，但狀況好的時候，我能用這個配速跑完整個半馬。為什麼不把閾值設快一點？因為設在 3:30，換算出來的輕鬆跑、Z3、Z5 配速會全部變快，平常的課表就跑不到了。
@@ -76,7 +74,3 @@ draft: false
 ## 理想的訓練天氣
 
 以台灣來說，我覺得 **18 到 20 度、大晴天**是最理想的訓練天氣。低於 15 度會濕冷，高於 22 度就開始有點熱。如果你的關鍵課表能挑天氣，盡量放在這樣的日子，跑出來的數據也比較有參考價值。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

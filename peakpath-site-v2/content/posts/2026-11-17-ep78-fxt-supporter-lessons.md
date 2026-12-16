@@ -1,17 +1,15 @@
 ---
 title: 長距離比賽裡，那些訓練之外的準備：生病、備品與關門時間
 slug: ep78-fxt-supporter-lessons
-subtitle: 《科班普通生》EP78 筆記：從 FXT 陪跑與場邊教練的一天，整理給選手和補給員的實用提醒
+subtitle: 從 FXT 陪跑與場邊教練的一天，整理給選手和補給員的實用提醒
 category: podcast-notes
 topic: racing-pacing
 date: 2026-11-17
-excerpt: 今年 FXT 我沒有參賽，而是陪跑員和場邊教練。一天之內看到賽前生病的選手開賽就棄賽、學生爆胎損失半小時、有人差幾秒被關門。這篇從 EP78 延伸：賽前生病怎麼判斷、補給車備品怎麼準備，以及追關門時間時怎麼穩穩推進。
+excerpt: 今年 FXT 我沒有參賽，而是陪跑員和場邊教練。一天之內看到賽前生病的選手開賽就棄賽、學生爆胎損失半小時、有人差幾秒被關門。這篇會談到：賽前生病怎麼判斷、補給車備品怎麼準備，以及追關門時間時怎麼穩穩推進。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP78〈FXT 記事〉。收聽連結在文末。</div>
-
 今年 FXT（極限鐵人）我沒有下場，身分是朋友的陪跑員，同時有四位學生在場上。從場邊看一場超長距離比賽，會看到很多和訓練無關、卻能直接決定結果的事。
 
 ## 賽前生病：退燒不等於能比賽
@@ -53,7 +51,3 @@ draft: false
 ## 努力提高的是機率
 
 努力訓練不代表比賽一定會還給你相等的結果，就像讀了很多書不代表一定考到某個分數。努力只是提高成功的機率。能做的，是把訓練之外可以準備的事都準備好：身體狀況、器材、補給、時間緩衝。剩下的，就坦然接受比賽給你的結果。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

@@ -1,17 +1,15 @@
 ---
 title: 226 之後怎麼恢復，下一個週期怎麼開始
 slug: ep76-after-kona
-subtitle: 《科班普通生》EP76 筆記：大賽後的身體訊號、冷卻期，以及用一堂閾值課重新出發
+subtitle: 大賽後的身體訊號、冷卻期，以及用一堂閾值課重新出發
 category: podcast-notes
 topic: nutrition-recovery
 date: 2026-11-06
-excerpt: 比完 Kona 後，我經歷了免疫力下降、能量低迷、腦袋變慢的一個月。這篇從 EP76 延伸：大賽後該預期哪些身體訊號、冷卻期怎麼過，以及下一個週期怎麼用一堂閾值課當基準、怎麼把重訓和舊傷處理放進來。
+excerpt: 比完 Kona 後，我經歷了免疫力下降、能量低迷、腦袋變慢的一個月。這篇會談到：大賽後該預期哪些身體訊號、冷卻期怎麼過，以及下一個週期怎麼用一堂閾值課當基準、怎麼把重訓和舊傷處理放進來。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP76〈KONA 後記〉。收聽連結在文末。</div>
-
 完成一場 226，很多人以為肌肉不痠了就代表恢復了。我比完 Kona 後的這一個月，才真正體會到大賽後的恢復，比肌肉痠痛複雜得多。
 
 ## 大賽後，預期這些訊號
@@ -58,7 +56,3 @@ draft: false
 我的左肩從大學開始就一直不太對勁，活動度也不如右肩。因為它沒有直接影響訓練和比賽，我一直沒有積極處理。這次決定趁休賽期正視它，做治療和輔助訓練。
 
 如果你身上也有這種「不影響訓練、所以一直放著」的小問題，休賽期是處理它的最好時機。慢性問題拖越久越難處理，而主賽季開始後，你就很難再有空檔。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

@@ -1,17 +1,15 @@
 ---
 title: 從 Kona 學到的 226 比賽準備：器材檢查、補給節奏與賽前移動
 slug: ep77-kona-race-report
-subtitle: 《科班普通生》EP77 筆記：變速失靈、螺絲鬆脫、36K 崩潰，那些可以提前避免的事
+subtitle: 變速失靈、螺絲鬆脫、36K 崩潰，那些可以提前避免的事
 category: podcast-notes
 topic: racing-pacing
 date: 2026-11-09
-excerpt: 我在 Kona 用 10 小時 11 分完賽，比個人最佳慢一小時。騎車段遇到水壺鬆脫、電子變速失靈、休息把螺絲鬆掉，跑步在 36K 後崩潰。這篇從 EP77 延伸：226 賽前的器材檢查清單、跑步段的補給節奏，以及長途比賽怎麼安排抵達時間。
+excerpt: 我在 Kona 用 10 小時 11 分完賽，比個人最佳慢一小時。騎車段遇到水壺鬆脫、電子變速失靈、休息把螺絲鬆掉，跑步在 36K 後崩潰。這篇會談到：226 賽前的器材檢查清單、跑步段的補給節奏，以及長途比賽怎麼安排抵達時間。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP77〈大島的事就留在大島〉。收聽連結在文末。</div>
-
 第一次站上 IRONMAN 世界錦標賽，我用 **10 小時 11 分**完賽（游泳 1:09、騎車 5:21、跑步 3:35），比個人最佳慢了一個小時。
 
 回頭看，有一部分是比賽本身的難度，但也有一部分是可以提前避免的。這篇把它們整理出來。
@@ -62,7 +60,3 @@ draft: false
 ## 比賽時，力氣全用在比賽上
 
 路上有很多加油的朋友，我頂多揮揮手。這是我對比賽的態度：比賽當天的每一分力氣和專注力，都要用在比賽上。賽後再好好謝謝大家。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

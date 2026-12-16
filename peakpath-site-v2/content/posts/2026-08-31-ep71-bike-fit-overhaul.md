@@ -1,17 +1,15 @@
 ---
 title: 騎車卡卡的，可能不是體能問題：一次專業 fitting 帶來的改變
 slug: ep71-bike-fit-overhaul
-subtitle: 《科班普通生》EP71 筆記：Reach、Stack、曲柄長度與 Q 值，以及高疲勞週的判斷
+subtitle: Reach、Stack、曲柄長度與 Q 值，以及高疲勞週的判斷
 category: podcast-notes
 topic: gear-tech
 date: 2026-08-31
-excerpt: 我一直覺得自己騎車的體能有進步，比賽的騎車段卻總是拖後腿。這次做了專業 fitting，結論是四個字：相見恨晚。這篇從 EP71 延伸：fitting 的基本名詞、調整的順序、曲柄長度和 Q 值怎麼看，以及 TSB 長時間很低時身體會出現的訊號。
+excerpt: 我一直覺得自己騎車的體能有進步，比賽的騎車段卻總是拖後腿。這次做了專業 fitting，結論是四個字：相見恨晚。這篇會談到：fitting 的基本名詞、調整的順序、曲柄長度和 Q 值怎麼看，以及 TSB 長時間很低時身體會出現的訊號。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP71〈自行車設定大改造〉。收聽連結在文末。</div>
-
 我一直是對騎姿很不敏感的人。不會一出門就下車調座墊，也不太在意卡鞋扣片的位置。以前我覺得這是優點，現在回頭看，這可能正是我騎車表現被卡住的原因：體能和功率一直在進步，比賽的騎車段卻總是比較拖後腿。
 
 上一次 fitting 已經是好幾年前的事。這次換了新的空力把，趁機請專業 fitter 重新調整，結論只有四個字：**相見恨晚。**
@@ -65,7 +63,3 @@ fitter 也幫我重新調了卡鞋扣片。沒有什麼特別的方法，就是�
 這種高負荷的訓練塊可以做，但要有計畫地結束它。這兩週結束後，我就安排了減量週。延伸給使用 TrainingPeaks 的人：TSB 很低的時候，除了看數字，也要注意睡眠、食慾和情緒，這些都是身體在提醒你該恢復了。這兩週我試著把就寢時間提早到 9 點半到 10 點，早起的疲倦感確實少很多。
 
 這週還有一堂課值得分享：**7 × 2K，大約 4:05/km，比我的 IRONMAN 配速稍快。** 這堂課我從四週前的 4 × 2K 開始，每週加一趟，強度維持不變。用增加趟數而不是加快配速的方式來推進，是一種很穩定的進步方法。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

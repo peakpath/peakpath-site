@@ -1,17 +1,15 @@
 ---
 title: 一個月只練一個重點：游泳衝刺、夏天間歇與齒比調整
 slug: ep65-speed-block-summer
-subtitle: 《科班普通生》EP65 筆記：天花板不夠高，閾值就上不去；以及熱天跑間歇怎麼不爆掉
+subtitle: 天花板不夠高，閾值就上不去；以及熱天跑間歇怎麼不爆掉
 category: podcast-notes
 topic: training-methods
 date: 2026-07-20
-excerpt: 為了準備田徑賽，我花一個月專練游泳和跑步的速度，騎車只維持有氧。這篇從 EP65 延伸：為什麼長距離游泳也要練最大速度、兩種游泳速度課表、夏天的 400 和 800 間歇怎麼配速，以及換大盤與大飛輪時怎麼算齒比。
+excerpt: 為了準備田徑賽，我花一個月專練游泳和跑步的速度，騎車只維持有氧。這篇會談到：為什麼長距離游泳也要練最大速度、兩種游泳速度課表、夏天的 400 和 800 間歇怎麼配速，以及換大盤與大飛輪時怎麼算齒比。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP65〈築夢之前先回到初衷〉。收聽連結在文末。</div>
-
 ## 一段時間，只選一個重點
 
 這個月我報名了田徑賽的五千和一萬公尺，所以訓練重點很明確：**游泳和跑步練速度，騎車只維持有氧。**
@@ -69,7 +67,3 @@ draft: false
 - **選清晨跑。**
 - **先估算自己的流汗量**，補給帶足：水、電解質、冰塊。
 - **長距離有氧跑不在意速度**，大約每公里 5 分到 5 分 10 秒。我流汗量很大，所以每兩三公里就停下來花 10 秒補水補電解質。只要夠細心，夏天的長跑一樣可以完成。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

@@ -1,17 +1,15 @@
 ---
 title: 你到底流了多少汗：用體重計算汗液流失量，抓出自己的補水與電解質配方
 slug: ep61-sweat-rate-calculation
-subtitle: 《科班普通生》EP61 筆記：減法式訓練的思路、汗液流失的計算公式、體重下降幾 % 會影響表現、電解質與訓練後補水怎麼算
+subtitle: 減法式訓練的思路、汗液流失的計算公式、體重下降幾 % 會影響表現、電解質與訓練後補水怎麼算
 category: podcast-notes
 topic: nutrition-recovery
 date: 2026-06-08
-excerpt: 補水補得夠不夠，靠感覺常常是錯的。這篇從 EP61 延伸：只要一台體重計和一台電子秤，量四個數字就能算出汗液流失量，再換算訓練中要補多少電解質、訓練後要再喝多少。附上我在室內騎台 1.5 小時的實際計算。
+excerpt: 補水補得夠不夠，靠感覺常常是錯的。這篇會談到：只要一台體重計和一台電子秤，量四個數字就能算出汗液流失量，再換算訓練中要補多少電解質、訓練後要再喝多少。附上我在室內騎台 1.5 小時的實際計算。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP61〈如何計算汗液流失量〉。收聽連結在文末。</div>
-
 賽季結束後，我比較偏向「減法式」的訓練：不是加更多東西，而是把原本就在做的事情做得更好。補水就是一個典型的例子。
 
 ## 減法式訓練：先把原本的事做好
@@ -87,7 +85,3 @@ draft: false
 - **換項目或環境**：室內騎台和戶外跑步完全不同，夏天戶外跑步要另外量一次。
 
 很多人量完才發現自己平常喝得太少。補對水不會讓訓練突然變強，但會讓同樣的強度做起來更舒服、恢復更快，下一次訓練也練得更好。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

@@ -1,17 +1,15 @@
 ---
 title: 226 賽前最大量的一週怎麼練：關鍵課表與減量的彈性
 slug: ep75-protect-athletes-passion
-subtitle: 《科班普通生》EP75 筆記：一週 21 小時、back-to-back 大週末，以及為什麼長期進步要循序漸進
+subtitle: 一週 21 小時、back-to-back 大週末，以及為什麼長期進步要循序漸進
 category: podcast-notes
 topic: training-methods
 date: 2026-09-28
-excerpt: Kona 出發前最大量的一週，我練了 21 小時多、TSS 約 1200。這篇從 EP75 延伸：賽前大週末的兩堂關鍵課怎麼設計、配速上限和比賽目標的差別、有長途移動時減量怎麼調整，以及為什麼訓練量要循序漸進地往上疊。
+excerpt: Kona 出發前最大量的一週，我練了 21 小時多、TSS 約 1200。這篇會談到：賽前大週末的兩堂關鍵課怎麼設計、配速上限和比賽目標的差別、有長途移動時減量怎麼調整，以及為什麼訓練量要循序漸進地往上疊。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP75。收聽連結在文末。</div>
-
 Kona 出發前，我連續兩週都練了 **21 小時多，每週 TSS 大約 1200**。這是整個備賽週期裡量最大的時候，這篇整理那個週末的兩堂關鍵課，以及背後的設計邏輯。
 
 ## 週六：5 小時騎車接 14K 轉換跑
@@ -57,7 +55,3 @@ Kona 出發前，我連續兩週都練了 **21 小時多，每週 TSS 大約 120
 - **規劃是自己吃得下來的。** 每年的訓練量適度往上加，而不是一次跳很多。
 
 不一定要贏在起跑點，但循序漸進，才能看到更遠的終點。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

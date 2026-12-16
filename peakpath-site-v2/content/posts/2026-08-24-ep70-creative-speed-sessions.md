@@ -1,17 +1,15 @@
 ---
 title: 速度需要環境：游泳速度課的引導練法，和訓練夥伴該怎麼用
 slug: ep70-creative-speed-sessions
-subtitle: 《科班普通生》EP70 筆記：30 × 50 公尺的蛙鞋引導、個別化訓練與團練的平衡，以及怎麼讀 PMC 趨勢
+subtitle: 30 × 50 公尺的蛙鞋引導、個別化訓練與團練的平衡，以及怎麼讀 PMC 趨勢
 category: podcast-notes
 topic: training-methods
 date: 2026-08-24
-excerpt: 兩個人一起練游泳速度課，跟在後面的人常常練不到衝刺的感覺。我們想到一個辦法：帶頭的人穿蛙鞋。這篇從 EP70 延伸：速度引導的原理與做法、耐力運動的個別化和團練怎麼平衡，以及怎麼用 PMC 圖和生活指標一起判斷訓練狀態。
+excerpt: 兩個人一起練游泳速度課，跟在後面的人常常練不到衝刺的感覺。我們想到一個辦法：帶頭的人穿蛙鞋。這篇會談到：速度引導的原理與做法、耐力運動的個別化和團練怎麼平衡，以及怎麼用 PMC 圖和生活指標一起判斷訓練狀態。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP70〈速度課表的創意做法〉。收聽連結在文末。</div>
-
 ## 原本的游泳速度課
 
 這個月我游泳的重點是速度，最常做的課表是：
@@ -70,7 +68,3 @@ draft: false
 - **體感：** 身體是累但還有餘裕，還是已經被拉垮。
 
 數據是用來佐證體感的「技術分析」。當數字、體感和生活狀態三者一致時，就代表訓練走在對的方向上。像這週練了 24 小時，身體雖然疲勞，但沒有到練爆或累垮，就是可以繼續推進的訊號。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

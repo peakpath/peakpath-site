@@ -1,17 +1,15 @@
 ---
 title: 運動員要看的是整個生涯：從長期運動員發展模式談起
 slug: ep73-elementary-sports-class
-subtitle: 《科班普通生》EP73 筆記：每個年紀該練什麼，為什麼太早專項化會讓路變短
+subtitle: 每個年紀該練什麼，為什麼太早專項化會讓路變短
 category: podcast-notes
 topic: mindset-development
 date: 2026-09-14
-excerpt: 孩子幾歲該開始專項訓練？成績要在什麼時候拚？這篇從 EP73 延伸，用長期運動員發展模式（LTAD）談每個階段的訓練重點、太早專項化的代價，以及為什麼把眼光放在整個訓練生涯，才能走得更遠。
+excerpt: 孩子幾歲該開始專項訓練？成績要在什麼時候拚？這篇用長期運動員發展模式（LTAD）談每個階段的訓練重點、太早專項化的代價，以及為什麼把眼光放在整個訓練生涯，才能走得更遠。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP73〈廢除國小體育班的討論〉。收聽連結在文末。</div>
-
 很多家長和教練都希望孩子「贏在起跑點」：越早開始專項、越早參加比賽、越早拿名次越好。但從運動科學的角度，一個運動員最重要的不是十歲時的成績，而是他能不能健康、有熱情地練到二十幾歲、三十幾歲，在身體真正成熟的時候站上巔峰。
 
 這就是長期運動員發展模式想回答的問題。
@@ -81,7 +79,3 @@ draft: false
 - **保護熱情。** 一個喜歡運動的孩子，才有機會練到能發揮潛力的年紀。
 
 不一定要贏在起跑點，但可以看到更遠的終點。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)
