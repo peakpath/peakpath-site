@@ -1,6 +1,6 @@
 ---
-title: 比賽與配速
+title: 個人比賽記錄
 slug: racing-pacing
-title_en: Racing & Pacing
+title_en: Race Reports
 order: 2
 ---
