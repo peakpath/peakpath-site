@@ -362,10 +362,6 @@ nav.open .mobile-menu{display:block;}
 }
 .chip:hover{border-color:var(--brass);color:var(--brass);}
 .chip.active{background:var(--brass);border-color:var(--brass);color:#1a1206;font-weight:600;}
-.filter-row:has(+ .topic-row:not([hidden])){margin-bottom:14px;}
-.topic-row{padding-top:14px;border-top:1px solid var(--line);}
-.topic-row[hidden]{display:none;}
-.chip-topic{font-size:13px;padding:6px 14px;}
 
 /* 文章卡片 */
 .post-list{display:flex;flex-direction:column;}

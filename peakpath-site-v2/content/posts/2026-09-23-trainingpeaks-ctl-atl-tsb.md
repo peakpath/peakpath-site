@@ -3,6 +3,7 @@ title: 看懂 TrainingPeaks 的體能曲線：CTL、ATL、TSB 到底在說什麼
 slug: trainingpeaks-ctl-atl-tsb
 subtitle: 三條線、一個數字，決定你該加量、該休息，還是該去比賽
 category: gear
+topic: gear-tech
 date: 2026-09-23
 excerpt: 打開 TrainingPeaks 的 Performance Management Chart，藍色、粉紅、黃色三條線交錯，很多人看了半年還是不確定它在說什麼。這篇用最白話的方式拆解 CTL（體能）、ATL（疲勞）與 TSB（狀態）怎麼算出來、各自代表什麼，以及排課時該怎麼用這三個數字判斷：加量、休息，還是準備比賽。
 cover: ''
