@@ -1,17 +1,15 @@
 ---
 title: 你的比賽配速，要加上溫度
 slug: ep81-hsinchu-half-marathon-heat-pace
-subtitle: 《科班普通生》EP81 筆記：同樣 3:40 配速、相差 6 度的兩場半馬，教我的熱天比賽與恢復
+subtitle: 同樣 3:40 配速、相差 6 度的兩場半馬，教我的熱天比賽與恢復
 category: podcast-notes
 topic: racing-pacing
 date: 2026-12-07
-excerpt: 北港馬 19 度、新竹馬 25 度，兩場都跑 3:40/km，成績只差 30 秒，賽後恢復卻差很多。這篇從 EP81 延伸：怎麼把溫度放進配速計畫、熱天比賽中怎麼判斷要不要跟、後段怎麼守，以及賽後怎麼恢復。
+excerpt: 北港馬 19 度、新竹馬 25 度，兩場都跑 3:40/km，成績只差 30 秒，賽後恢復卻差很多。這篇會談到：怎麼把溫度放進配速計畫、熱天比賽中怎麼判斷要不要跟、後段怎麼守，以及賽後怎麼恢復。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP81〈新竹城市馬拉松〉。收聽連結在文末。</div>
-
 兩週內我連跑了北港馬和新竹馬。兩場都是平路半馬，平均配速都在 3:40/km 左右，成績只差大約 30 秒。但北港跑完很快就恢復，新竹跑完全身痠痛，隔天整天腦袋轉不過來。
 
 |  | 北港馬 | 新竹馬 |
@@ -85,7 +83,3 @@ draft: false
 ## 數據的價值，是排除不確定
 
 科學化訓練不是保證你一定跑好的仙丹。它的價值在於，當你看得懂溫度、濕度和心率、配速之間的關係，就能在比賽前把很多不確定因素先排除，把失誤降到最低，剩下的再交給比賽當下解決。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

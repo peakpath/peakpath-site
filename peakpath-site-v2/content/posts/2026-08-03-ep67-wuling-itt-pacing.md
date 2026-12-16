@@ -1,17 +1,15 @@
 ---
 title: 長爬坡怎麼配瓦數：從西進武嶺 3 小時個人計時學到的配速與補給
 slug: ep67-wuling-itt-pacing
-subtitle: 《科班普通生》EP67 筆記：分段配瓦、AP 與 NP 的意義、自主練車的補給計算，以及短距離比賽後的疲勞
+subtitle: 分段配瓦、AP 與 NP 的意義、自主練車的補給計算，以及短距離比賽後的疲勞
 category: podcast-notes
 topic: racing-pacing
 date: 2026-08-03
-excerpt: 我自己獨推西進武嶺，用 3 小時 00 分 01 秒完成，平均功率 243 瓦、NP 247 瓦。這篇從 EP67 延伸：長爬坡怎麼分段配瓦、AP 和 NP 接近代表什麼、三小時沒有補給車時要帶多少水和碳水，以及為什麼短短的田徑賽也會讓人累好幾天。
+excerpt: 我自己獨推西進武嶺，用 3 小時 00 分 01 秒完成，平均功率 243 瓦、NP 247 瓦。這篇會談到：長爬坡怎麼分段配瓦、AP 和 NP 接近代表什麼、三小時沒有補給車時要帶多少水和碳水，以及為什麼短短的田徑賽也會讓人累好幾天。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP67〈西進武嶺ITT〉。收聽連結在文末。</div>
-
 這週我自主騎了一趟西進武嶺，以個人計時（ITT）的方式完成，Strava 總路段成績 **3 小時 00 分 01 秒**。上一次騎是 2020 年，成績大約 3 小時半。
 
 這篇整理的是這趟騎乘中，可以直接用在長爬坡和長距離騎乘的配速與補給方法。
@@ -67,7 +65,3 @@ NP 會把功率的起伏考慮進去：如果你一下衝、一下滑行，NP �
 - **小比賽之後不必急著回到主要訓練**，給自己兩三天的緩衝，下一個訓練塊反而會練得更好。
 
 這趟武嶺正好安排在恢復後，騎起來很順，也成為我回到 Kona 專項訓練前的一個好起點。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)

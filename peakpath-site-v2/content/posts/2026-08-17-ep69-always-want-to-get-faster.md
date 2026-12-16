@@ -1,17 +1,15 @@
 ---
 title: 器材和數據再多，變強的基本功不會變
 slug: ep69-always-want-to-get-faster
-subtitle: 《科班普通生》EP69 筆記：用「這能不能讓我變快」過濾每個決定，以及熱天課表的補水
+subtitle: 用「這能不能讓我變快」過濾每個決定，以及熱天課表的補水
 category: podcast-notes
 topic: mindset-development
 date: 2026-08-17
-excerpt: 十年間，碼錶變成 GPS 手錶，紅土跑道變成 PU，訓練有了 TSS、TSB 和各種軟體。但有些事情從來沒變。這篇從 EP69 延伸：怎麼用一個簡單的問題過濾生活中的選擇、哪些基本功不能被科技取代，以及熱天做間歇時要喝多少水。
+excerpt: 十年間，碼錶變成 GPS 手錶，紅土跑道變成 PU，訓練有了 TSS、TSB 和各種軟體。但有些事情從來沒變。這篇會談到：怎麼用一個簡單的問題過濾生活中的選擇、哪些基本功不能被科技取代，以及熱天做間歇時要喝多少水。
 cover: ''
 toc: true
 draft: false
 ---
-<div class="callout"><b>PODCAST 筆記</b>　本文整理並延伸自《科班普通生》EP69〈每分每秒都想變強〉。收聽連結在文末。</div>
-
 ## 十年間，變了什麼
 
 我剛開始練跑步時，手上只有計時的電子錶，跑道是紅土，課表靠教練的經驗。現在我們有 GPS 手錶、心率、HRV，跑道全部換成 PU，訓練有 TSS、TSB 和各種軟體把你照顧得好好的，跑鞋和腳踏車也一代比一代先進。
@@ -66,7 +64,3 @@ draft: false
 後來接觸週期化和個別化訓練，才明白配速跑的重點是**穩定**：用一個自己撐得住的速度，從頭到尾維持住。每一圈都全開，練到的不是配速，而是爆掉的經驗。
 
 如果你剛開始練間歇或配速跑，寧可前段保守一點，讓最後幾趟和第一趟一樣快，這才是有效的訓練。
-
-## 收聽完整單集
-
-[Spotify](https://open.spotify.com/show/1VsKwPhTrj9sheBrB9udav)　／　[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1802764883)　／　[其他平台](https://open.firstory.fm/user/cm88685k501fw01y791d862m6/platforms)
