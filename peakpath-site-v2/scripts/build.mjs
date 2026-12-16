@@ -14,7 +14,7 @@ const OUT = path.join(ROOT, "dist");
 const r = (...p) => path.join(ROOT, ...p);
 
 const CATEGORIES = [
-  { id: "podcast-notes", zh: "文章", en: "Articles" },
+  { id: "podcast-notes", zh: "每週文章", en: "Weekly Articles" },
   { id: "gear", zh: "器材與數據", en: "Gear & Data" },
   { id: "racing", zh: "賽事記錄", en: "Race Reports" },
   { id: "training-log", zh: "訓練記錄", en: "Training Log" },
