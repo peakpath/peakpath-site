@@ -1,6 +1,6 @@
 ---
-title: 攀峰心法
+title: 訓練思維
 slug: training-methods
-title_en: Summit Mindset
+title_en: Training Mindset
 order: 1
 ---
