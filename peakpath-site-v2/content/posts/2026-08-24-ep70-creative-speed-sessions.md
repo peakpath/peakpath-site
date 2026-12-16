@@ -3,6 +3,7 @@ title: 速度需要環境：游泳速度課的引導練法，和訓練夥伴該�
 slug: ep70-creative-speed-sessions
 subtitle: 《科班普通生》EP70 筆記：30 × 50 公尺的蛙鞋引導、個別化訓練與團練的平衡，以及怎麼讀 PMC 趨勢
 category: podcast-notes
+topic: training-methods
 date: 2026-08-24
 excerpt: 兩個人一起練游泳速度課，跟在後面的人常常練不到衝刺的感覺。我們想到一個辦法：帶頭的人穿蛙鞋。這篇從 EP70 延伸：速度引導的原理與做法、耐力運動的個別化和團練怎麼平衡，以及怎麼用 PMC 圖和生活指標一起判斷訓練狀態。
 cover: ''

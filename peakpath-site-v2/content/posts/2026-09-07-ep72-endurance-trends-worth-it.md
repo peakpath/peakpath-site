@@ -3,6 +3,7 @@ title: 熱適應、碳板鞋、重訓、AI 教練：耐力運動的流行趨勢�
 slug: ep72-endurance-trends-worth-it
 subtitle: 《科班普通生》EP72 筆記：用「有沒有用、花不花錢、值不值得」三個角度，檢視七個熱門趨勢
 category: podcast-notes
+topic: gear-tech
 date: 2026-09-07
 excerpt: 一位職業鐵人選手在 YouTube 上測試了七個耐力運動的流行趨勢，用有沒有用、花費、值不值得三個面向評分。這篇從 EP72 延伸：熱適應訓練怎麼做、自製甜菜根汁、碳板鞋適合誰、每週練幾小時才值得排重訓，以及 AI 教練能幫你什麼、不能幫你什麼。
 cover: ''

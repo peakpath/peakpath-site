@@ -3,6 +3,7 @@ title: 騎車卡卡的，可能不是體能問題：一次專業 fitting 帶來�
 slug: ep71-bike-fit-overhaul
 subtitle: 《科班普通生》EP71 筆記：Reach、Stack、曲柄長度與 Q 值，以及高疲勞週的判斷
 category: podcast-notes
+topic: gear-tech
 date: 2026-08-31
 excerpt: 我一直覺得自己騎車的體能有進步，比賽的騎車段卻總是拖後腿。這次做了專業 fitting，結論是四個字：相見恨晚。這篇從 EP71 延伸：fitting 的基本名詞、調整的順序、曲柄長度和 Q 值怎麼看，以及 TSB 長時間很低時身體會出現的訊號。
 cover: ''

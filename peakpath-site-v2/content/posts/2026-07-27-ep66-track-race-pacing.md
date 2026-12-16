@@ -3,6 +3,7 @@ title: 田徑場上的配速課：一萬公尺和五千公尺怎麼跑
 slug: ep66-track-race-pacing
 subtitle: 《科班普通生》EP66 筆記：別跟著第一圈衝、後段怎麼守，以及高強度比賽後的身體反應
 category: podcast-notes
+topic: racing-pacing
 date: 2026-07-27
 excerpt: 隔了十年，我回到田徑場跑一萬公尺和五千公尺，兩項都跑出個人最佳。這篇從 EP66 延伸：場地賽的配速怎麼抓、第一圈有人衝很快時該不該跟、最後衝刺怎麼安排，以及熱天比賽和高強度比賽後的恢復。
 cover: ''

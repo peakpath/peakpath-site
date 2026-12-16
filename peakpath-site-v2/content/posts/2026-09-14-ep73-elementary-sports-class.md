@@ -3,6 +3,7 @@ title: 運動員要看的是整個生涯：從長期運動員發展模式談起
 slug: ep73-elementary-sports-class
 subtitle: 《科班普通生》EP73 筆記：每個年紀該練什麼，為什麼太早專項化會讓路變短
 category: podcast-notes
+topic: mindset-development
 date: 2026-09-14
 excerpt: 孩子幾歲該開始專項訓練？成績要在什麼時候拚？這篇從 EP73 延伸，用長期運動員發展模式（LTAD）談每個階段的訓練重點、太早專項化的代價，以及為什麼把眼光放在整個訓練生涯，才能走得更遠。
 cover: ''

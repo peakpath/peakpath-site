@@ -3,6 +3,7 @@ title: 器材和數據再多，變強的基本功不會變
 slug: ep69-always-want-to-get-faster
 subtitle: 《科班普通生》EP69 筆記：用「這能不能讓我變快」過濾每個決定，以及熱天課表的補水
 category: podcast-notes
+topic: mindset-development
 date: 2026-08-17
 excerpt: 十年間，碼錶變成 GPS 手錶，紅土跑道變成 PU，訓練有了 TSS、TSB 和各種軟體。但有些事情從來沒變。這篇從 EP69 延伸：怎麼用一個簡單的問題過濾生活中的選擇、哪些基本功不能被科技取代，以及熱天做間歇時要喝多少水。
 cover: ''

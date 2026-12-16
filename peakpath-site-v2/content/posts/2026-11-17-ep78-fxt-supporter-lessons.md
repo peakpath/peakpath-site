@@ -3,6 +3,7 @@ title: 長距離比賽裡，那些訓練之外的準備：生病、備品與關�
 slug: ep78-fxt-supporter-lessons
 subtitle: 《科班普通生》EP78 筆記：從 FXT 陪跑與場邊教練的一天，整理給選手和補給員的實用提醒
 category: podcast-notes
+topic: racing-pacing
 date: 2026-11-17
 excerpt: 今年 FXT 我沒有參賽，而是陪跑員和場邊教練。一天之內看到賽前生病的選手開賽就棄賽、學生爆胎損失半小時、有人差幾秒被關門。這篇從 EP78 延伸：賽前生病怎麼判斷、補給車備品怎麼準備，以及追關門時間時怎麼穩穩推進。
 cover: ''

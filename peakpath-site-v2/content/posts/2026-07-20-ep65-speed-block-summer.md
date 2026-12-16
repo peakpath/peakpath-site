@@ -3,6 +3,7 @@ title: 一個月只練一個重點：游泳衝刺、夏天間歇與齒比調整
 slug: ep65-speed-block-summer
 subtitle: 《科班普通生》EP65 筆記：天花板不夠高，閾值就上不去；以及熱天跑間歇怎麼不爆掉
 category: podcast-notes
+topic: training-methods
 date: 2026-07-20
 excerpt: 為了準備田徑賽，我花一個月專練游泳和跑步的速度，騎車只維持有氧。這篇從 EP65 延伸：為什麼長距離游泳也要練最大速度、兩種游泳速度課表、夏天的 400 和 800 間歇怎麼配速，以及換大盤與大飛輪時怎麼算齒比。
 cover: ''

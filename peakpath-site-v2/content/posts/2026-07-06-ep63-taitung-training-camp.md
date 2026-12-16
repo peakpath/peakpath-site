@@ -3,6 +3,7 @@ title: 跟強者一起訓練兩週，我學到的不是速度，而是細節
 slug: ep63-taitung-training-camp
 subtitle: 《科班普通生》EP63 筆記：訓練前的活動度、髖關節、游泳補水與裝備，以及移地訓練的價值
 category: podcast-notes
+topic: training-methods
 date: 2026-07-06
 excerpt: 我到台東和一位職業選手、兩位國手一起訓練了兩週。跟強的人練，不會讓你直接變得跟他一樣快，但能看到他們藏在訓練以外的細節。這篇從 EP63 延伸：每次訓練前的活動度、被忽略的髖關節、游泳時的補水、能花錢立即解決的問題就馬上解決，以及怎麼從強者身上學習。
 cover: ''
