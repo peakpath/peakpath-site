@@ -40,7 +40,7 @@ content:
         label: 分類
         type: select
         required: true
-        default: training
+        default: podcast-notes
         options:
           values:
             - value: gear
@@ -52,10 +52,10 @@ content:
             - value: training
               label: 訓練知識
             - value: podcast-notes
-              label: PODCAST 筆記
+              label: 文章（Podcast 延伸）
       - name: topic
-        label: 主題（PODCAST 筆記用）
-        description: 分類選 PODCAST 筆記時請選一個主題，讀者可以在筆記列表用主題篩選。想要新主題，到左邊「PODCAST 筆記主題」新增。
+        label: 主題
+        description: 每篇文章選一個主題，讀者可以在文章列表用主題篩選。想要新主題，到左邊「文章主題」新增。
         type: reference
         options:
           collection: topics
@@ -86,9 +86,9 @@ content:
         label: 內文
         type: rich-text
 
-  # ---------------- PODCAST 筆記主題 ----------------
+  # ---------------- 文章主題 ----------------
   - name: topics
-    label: PODCAST 筆記主題
+    label: 文章主題
     type: collection
     path: peakpath-site-v2/content/topics
     filename: "{fields.slug}.md"

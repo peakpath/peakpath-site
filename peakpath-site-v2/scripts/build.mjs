@@ -14,7 +14,7 @@ const OUT = path.join(ROOT, "dist");
 const r = (...p) => path.join(ROOT, ...p);
 
 const CATEGORIES = [
-  { id: "podcast-notes", zh: "PODCAST 筆記", en: "Podcast Notes" },
+  { id: "podcast-notes", zh: "文章", en: "Articles" },
   { id: "gear", zh: "器材與數據", en: "Gear & Data" },
   { id: "racing", zh: "賽事記錄", en: "Race Reports" },
   { id: "training-log", zh: "訓練記錄", en: "Training Log" },
@@ -134,7 +134,7 @@ for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f =
   if (data.draft) { console.log("  (草稿，略過) " + file); continue; }
   if (!data.title) { console.warn("  ⚠ 沒有標題，略過 " + file); continue; }
 
-  if (data.category === "podcast-notes" && !topicId(data.topic)) console.warn("  ⚠ PODCAST 筆記沒有選主題：" + file);
+  if (data.category === "podcast-notes" && !topicId(data.topic)) console.warn("  ⚠ 文章沒有選主題：" + file);
   let slug = slugify(data.slug) || slugify(file);
   while (seen.has(slug)) slug += "-2";
   seen.add(slug);
