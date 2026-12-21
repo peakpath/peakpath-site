@@ -14,13 +14,13 @@ draft: false
 
 | 分段 | 時間 |
 | --- | --- |
-| 0–5K | 17:58 |
+| 0–5K | 17:59 |
 | 5–10K | 17:52 |
 | 10–15K | 17:55 |
 | 15–20K | 17:56 |
-| 最後兩公里 | 3:26、3:23/km |
+| 最後 1.15K | 3:50（3:21/km） |
 
-前 20K 每 5K 的差距不到 10 秒，最後兩公里再拉出一段。這篇想拆解的，是這場比賽裡每個階段的判斷，以及背後的訓練。
+前 20K 每 5K 的差距不到 10 秒，最後一段再拉出來。這篇想拆解的，是這場比賽裡每個階段的判斷，以及背後的訓練。
 
 ## 比賽早上，先在家做 15 分鐘活動度
 
@@ -37,6 +37,13 @@ draft: false
 ## 冷雨天：排隊時的保暖，和起跑後的「卡」
 
 當天起跑大約 14 度、下雨，前一週都是 20 度出頭的晴天，比賽日剛好急轉直下。我穿了輕便雨衣、戴一次性的塑膠手套，手上拿一小瓶運動飲料，排隊時比較舒服，起跑前再把雨衣脫掉。
+
+起跑前，大家都穿著輕便雨衣在雨中等待。
+
+<figure>
+<img src="/assets/img/posts/ep83/start-rain.jpg" alt="起跑前的冷雨，雨衣是排隊時最好的朋友" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>起跑前的冷雨，雨衣是排隊時最好的朋友</figcaption>
+</figure>
 
 即使做了很多暖身，排隊加上等待前後也花了四十幾分鐘。起跑後我的身體並沒有很快到位：呼吸跟不上、肌肉很卡、特別喘，但體能明明還很飽。
 
@@ -64,6 +71,11 @@ draft: false
 - **一口氣爆衝上去。** 花 30 秒、1 分鐘直接吸上，生理成本很高。就像在高速公路把油門踩到底、轉速拉到 5000 一直開，最傷車。
 - **一直不追。** 一個人在後面被風吹，卻拿不到集團的效應。
 
+<figure>
+<img src="/assets/img/posts/ep83/pack.jpg" alt="比賽中段跟著小集團推進" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>比賽中段跟著小集團推進</figcaption>
+</figure>
+
 比較好的做法是**穩穩地、分次地縮短距離**：
 
 - 小幅加速一下，再回到穩定配速。
@@ -90,13 +102,28 @@ draft: false
 
 這時我**不再看配速，改用體感**，把感覺逼到極限。上麥帥橋用力加速，下坡利用慣性提高步頻，下橋後剩下一點多公里的直線，就當成一趟短間歇全開到底，不看錶、不管哪裡不舒服。
 
+<figure>
+<img src="/assets/img/posts/ep83/final-push.jpg" alt="後段不看錶，用體感推到底" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>後段不看錶，用體感推到底</figcaption>
+</figure>
+
 結果最後兩公里跑出 3:26 和 3:23/km，比平均快了大約 10 秒，兩公里合起來多賺了 20 秒以上。如果最後三公里稍微放掉，成績很可能就保不住 1:15 開頭。
 
 ## 每 5K 按一次 lap
 
 這場我臨時決定每 5K 按一次 lap。以前我都不按，因為分析軟體可以事後選取距離。但現場按 lap 有兩個好處：比賽中你可以馬上看到這一段跑得如何，賽後也能直接比較每段的差距，像上面那張表一樣一眼看出配速有沒有掉。
 
+<figure>
+<img src="/assets/img/posts/ep83/laps.jpg" alt="每 5K 一圈：四段都是 3:35/km，最後 1.15K 拉到 3:21/km" loading="lazy" style="max-width:420px;margin:0 auto;">
+<figcaption>每 5K 一圈：四段都是 3:35/km，最後 1.15K 拉到 3:21/km</figcaption>
+</figure>
+
 ## 這個週期最大的收穫：用更低的成本跑一樣快
+
+<figure>
+<img src="/assets/img/posts/ep83/after-race.jpg" alt="賽後" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>賽後</figcaption>
+</figure>
 
 過去幾年，我都是用鐵人的體能水準去跑半馬，靠體能破 PB。跑完會覺得很累，好像這就是極限了。
 
