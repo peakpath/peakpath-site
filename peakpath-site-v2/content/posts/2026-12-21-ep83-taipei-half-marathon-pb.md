@@ -1,7 +1,7 @@
 ---
-title: 台北馬半馬破 PB 1:15:32：前段穩住、中段追團、最後 3K 開到底
+title: 年末新 PB：雨戰 2026 台北馬
 slug: ep83-taipei-half-marathon-pb
-subtitle: 從賽前暖身、起跑卡位到後段配速，這場個人最佳的實戰判斷
+subtitle: 半馬 1:15:32，從賽前暖身、起跑卡位到後段配速的實戰判斷
 category: podcast-notes
 topic: racing-pacing
 date: 2026-12-21
