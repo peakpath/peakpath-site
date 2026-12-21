@@ -1,5 +1,5 @@
 ---
-title: 2026 台北馬半馬 1:15:32：前段穩住、中段追團、最後 3K 開到底
+title: 台北馬半馬破 PB 1:15:32：前段穩住、中段追團、最後 3K 開到底
 slug: ep83-taipei-half-marathon-pb
 subtitle: 從賽前暖身、起跑卡位到後段配速，這場個人最佳的實戰判斷
 category: podcast-notes
