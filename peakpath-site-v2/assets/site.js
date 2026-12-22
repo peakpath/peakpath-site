@@ -32,7 +32,7 @@ const SHARED_I18N = {
     brand_name: "PeakPath Coaching",
     nav_about: "關於我", nav_pricing: "一對一教練", nav_plans: "訓練課表", nav_blog: "每週文章", nav_podcast: "Podcast",
     nav_services: "企業合作", nav_faq: "常見問題", nav_contact: "聯絡我", nav_cta: "預約諮詢",
-    foot_tag: "峰無止境，行者不息。", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
+    foot_tag: "峰無止境，行者不息。", foot_line: "加入 LINE 官方帳號", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "任何運動皆具風險，請依自身健康狀況評估參與；具心血管疾病或傷病未癒者，請先諮詢醫師。",
     read_more: "閱讀全文 →", all_topics: "全部主題", all: "全部", no_posts: "這個主題還沒有文章，敬請期待。",
     zh_only: "",
@@ -44,7 +44,7 @@ const SHARED_I18N = {
     brand_name: "PeakPath Coaching",
     nav_about: "About", nav_pricing: "1:1 Coaching", nav_plans: "Training Plans", nav_blog: "Weekly Articles", nav_podcast: "Podcast",
     nav_services: "Corporate", nav_faq: "FAQ", nav_contact: "Contact", nav_cta: "Book a Call",
-    foot_tag: "The peak has no limit. The path never stops.", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
+    foot_tag: "The peak has no limit. The path never stops.", foot_line: "Join my LINE Official Account", foot_copy: "© 2026 PeakPath Coaching. All rights reserved.",
     foot_safety: "All exercise carries risk. Assess your own health before training; consult a doctor if you have a heart condition or an unhealed injury.",
     read_more: "Read article →", all: "All", all_topics: "All topics", no_posts: "No articles in this category yet — stay tuned.",
     zh_only: "Articles are currently published in Chinese.",
@@ -108,6 +108,10 @@ function buildFooter() {
           <span data-i18n="brand_name">PeakPath Coaching</span>
         </div>
         <div class="foot-tag" data-i18n="foot_tag"></div>
+        <a class="foot-line" data-link="line" href="${SITE.line}" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 3.95 3.58 7.26 8.42 7.9.33.07.78.22.89.5.1.26.07.66.03.92l-.14.87c-.04.26-.2 1 .87.55 1.08-.46 5.8-3.42 7.92-5.85C21.34 13.85 22 12.5 22 11c0-4.42-4.48-8-10-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span data-i18n="foot_line">加入 LINE 官方帳號</span>
+        </a>
       </div>
       <div class="foot-links">
         <a href="${navHref("#about")}" data-i18n="nav_about"></a>
