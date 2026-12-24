@@ -110,13 +110,13 @@
               <label><input type="radio" name="方案" value="學生方案"> 學生方案（需附學生證）</label>
             </div>
           </div>
-          <div class="field" data-group-required>
-            <span class="q">訓練內容<span class="req">*</span><span class="opt">可複選</span></span>
+          <div class="field">
+            <span class="q">訓練內容<span class="req">*</span></span>
             <div class="choices">
-              <label><input type="checkbox" name="訓練內容" value="鐵人三項"> 鐵人三項（游泳／自行車／跑步）</label>
-              <label><input type="checkbox" name="訓練內容" value="自行車"> 自行車</label>
-              <label><input type="checkbox" name="訓練內容" value="跑步"> 跑步</label>
-              <label><input type="checkbox" name="訓練內容" value="游泳"> 游泳</label>
+              <label><input type="radio" name="訓練內容" value="鐵人三項" required> 鐵人三項（游泳／自行車／跑步）</label>
+              <label><input type="radio" name="訓練內容" value="自行車"> 自行車</label>
+              <label><input type="radio" name="訓練內容" value="跑步"> 跑步</label>
+              <label><input type="radio" name="訓練內容" value="游泳"> 游泳</label>
             </div>
           </div>
         </fieldset>
@@ -252,18 +252,8 @@
 
 <script>
 window.PAGE_I18N = { zh: {}, en: {} };
-// 複選題至少要勾一個
 document.querySelector(".apply-form").addEventListener("submit", function (e) {
   const err = document.getElementById("form-error");
-  for (const g of this.querySelectorAll("[data-group-required]")) {
-    if (!g.querySelector("input:checked")) {
-      e.preventDefault();
-      err.textContent = "請至少勾選一項「" + g.querySelector(".q").childNodes[0].textContent.trim() + "」。";
-      err.style.display = "block";
-      g.scrollIntoView({ behavior: "smooth", block: "center" });
-      return;
-    }
-  }
   err.style.display = "none";
   // 用背景送出，成功後轉到感謝頁
   e.preventDefault();
