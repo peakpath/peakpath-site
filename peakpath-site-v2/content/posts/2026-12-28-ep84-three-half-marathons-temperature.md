@@ -20,6 +20,11 @@ draft: false
 
 北港是陰天，新竹又熱又濕，台北下著雨。最後這場，也是我的半馬新 PB。
 
+<figure>
+<img src="/assets/img/posts/ep84/taipei-rain.jpg" alt="台北馬：約 14 度的雨天，是三場裡最冷的一場" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>台北馬：約 14 度的雨天，是三場裡最冷的一場</figcaption>
+</figure>
+
 ## 為什麼這三場可以拿來比較
 
 我讀研究所時做過運動科學的實驗。做實驗要先分清楚三種變因：你主動改變的「操作變因」、要保持一樣的「控制變因」，還有最後測量出來的「應變變因」。
@@ -49,6 +54,11 @@ draft: false
 
 我自己的解讀是，低溫給了我更多籌碼。散熱的負擔變小，同樣的力氣可以多分一些給前進，我才有本錢跟著身邊的跑者把配速往上拉。
 
+<figure>
+<div style="overflow-x:auto;"><img src="/assets/img/posts/ep84/taipei-hr-pace.jpg" alt="台北馬全程：紅線是心率，綠線是配速，灰色是海拔。心率和配速大部分時間都很平穩" loading="lazy" style="width:100%;min-width:660px;max-width:none;"></div>
+<figcaption>台北馬全程：紅線是心率，綠線是配速，灰色是海拔。心率和配速大部分時間都很平穩（手機可左右滑動）</figcaption>
+</figure>
+
 如果想用一個數字比較，可以算「每公里花了幾下心跳」，也就是平均心率乘以每公里的分鐘數。用完賽時間換算，三場大約是：
 
 | 比賽 | 每公里心跳數 |
@@ -71,6 +81,11 @@ draft: false
 - **每次記下四件事：** 氣溫與濕度、平均配速、平均心率、隔天的疲勞感。
 - **以溫度分組來看。** 例如 15 度以下、15 到 20 度、20 到 25 度、25 度以上，看看自己在每一組通常跑多少。
 - **比賽前先查預報，再對照自己的紀錄。** 目標配速從相近溫度的紀錄出發，而不是直接拿最佳成績來套。
+
+<figure>
+<img src="/assets/img/posts/ep84/taipei-laps.jpg" alt="台北馬的分段紀錄：前四個 5K 都是 3:35/km，心率從 173 慢慢升到 178。再補上氣溫和隔天的疲勞感，就是一筆完整的資料" loading="lazy" style="max-width:420px;margin:0 auto;">
+<figcaption>台北馬的分段紀錄：前四個 5K 都是 3:35/km，心率從 173 慢慢升到 178。再補上氣溫和隔天的疲勞感，就是一筆完整的資料</figcaption>
+</figure>
 
 累積幾年之後，你就有一份屬於自己的資料庫。它能讓你在熱天不會跑爆，在涼天也不會低估自己。
 
@@ -99,6 +114,11 @@ draft: false
 
 課表是完成了，三個 5K 都在 3:46 到 3:48/km，跑前也覺得身體準備好了。但還沒跑完，腳就開始僵硬，結束時出現很嚴重的鐵腿，像剛做完重訓。以我過去的經驗，很少在跑完的當下就這樣。
 
+<figure>
+<img src="/assets/img/posts/ep84/taipei-run-your-way.jpg" alt="台北馬在雨中全力推進，比原本的最佳成績快了一分半" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>台北馬在雨中全力推進，比原本的最佳成績快了一分半</figcaption>
+</figure>
+
 我的判斷是，台北馬一次把最佳成績推進了一分半，身體需要的恢復時間比我感覺到的更長。所以那天下午原本要騎的車直接取消，接下來幾天也會練得保守一點。
 
 這也是我想提醒你的地方：
@@ -108,6 +128,11 @@ draft: false
 - **身體給出警訊，當天就調整。** 少騎一趟車，不會影響你的體能；硬把課表補完，可能會影響下一場比賽。
 
 ## 下一場：渣打全馬
+
+<figure>
+<img src="/assets/img/posts/ep84/taipei-stride.jpg" alt="台北馬途中，這個跑步週期最關鍵的一場" loading="lazy" style="max-width:520px;margin:0 auto;">
+<figcaption>台北馬途中，這個跑步週期最關鍵的一場</figcaption>
+</figure>
 
 接下來是 1 月的渣打全馬，這會是我人生第二場單純的全馬。第一場是 2023 年的台北馬，其他的 42 公里都是在 226 裡跑的，所以我對這個項目還算是新手。
 
