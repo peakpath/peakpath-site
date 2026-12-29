@@ -81,7 +81,6 @@ if (!SHOW_PLANS) {
   redirects.push(`/plans  ${HOME_AT_ABOUT ? "/about/" : "/"}  302`, `/plans/*  ${HOME_AT_ABOUT ? "/about/" : "/"}  302`);
   console.log("  (訓練課表未開放，略過課表頁)");
 }
-if (redirects.length) write("_redirects", redirects.join("\n") + "\n");
 write("assets/settings.js", `window.SITE_SETTINGS = ${JSON.stringify(settings, null, 2)};\n`);
 
 // ---------- 2. 課表 ----------
@@ -131,7 +130,13 @@ const fixBold = md => md.replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>");
 
 for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f => f.endsWith(".md")) : []) {
   const { data, content } = matter(fs.readFileSync(path.join(postsDir, file), "utf8"));
-  if (data.draft) { console.log("  (草稿，略過) " + file); continue; }
+  if (data.draft) {
+    console.log("  (草稿，略過) " + file);
+    // 下架的文章可能還留在 Cloudflare 快取裡，草稿的網址先導回文章列表；重新發布後會自動取消
+    const s = slugify(data.slug) || slugify(file);
+    redirects.push(`/blog/posts/${s}  /blog/  302`, `/blog/posts/${s}.html  /blog/  302`);
+    continue;
+  }
   if (!data.title) { console.warn("  ⚠ 沒有標題，略過 " + file); continue; }
 
   if (data.category === "podcast-notes" && !topicId(data.topic)) console.warn("  ⚠ 文章沒有選主題：" + file);
@@ -184,6 +189,7 @@ for (const file of fs.existsSync(postsDir) ? fs.readdirSync(postsDir).filter(f =
   });
   console.log("  ✓ " + slug);
 }
+if (redirects.length) write("_redirects", redirects.join("\n") + "\n");
 posts.sort((a, b) => b.date.localeCompare(a.date));
 write("assets/posts.js",
   `window.CATEGORIES = ${JSON.stringify(CATEGORIES, null, 2)};\nwindow.TOPICS = ${JSON.stringify(TOPICS, null, 2)};\nwindow.POSTS = ${JSON.stringify(posts, null, 2)};\n`);
