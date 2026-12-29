@@ -445,7 +445,7 @@ nav.open .mobile-menu{display:block;}
 .article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;}
 .article-body th{color:var(--brass);font-weight:600;}
 .table-scroll{overflow-x:auto;}
-.toc{border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin:8px 0 8px;background:var(--ink-2);}
+.toc{position:static;backdrop-filter:none;border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin:8px 0 8px;background:var(--ink-2);}
 .toc b{font-size:13px;color:var(--brass);letter-spacing:.04em;display:block;margin-bottom:8px;}
 .toc ol{margin:0;padding-left:1.2em;font-size:15px;}
 .toc a{color:var(--paper-dim);text-decoration:none;}
