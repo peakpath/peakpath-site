@@ -450,7 +450,7 @@ nav.open .mobile-menu{display:block;}
 .article-body .photo-row.two{width:min(820px,calc(100vw - 64px));}
 .article-body .photo-row.four{width:min(1200px,calc(100vw - 64px));}
 .photo-row>div{display:flex;flex-wrap:nowrap;gap:10px;}
-.photo-row a{flex:var(--r) 1 0;min-width:0;display:block;border:0;}
+.photo-row>div>a{flex:var(--r) 1 0;min-width:0;display:block;border:0;}
 .photo-row img{width:100%;height:auto;}
 @media (max-width: 640px){
   .article-body .photo-row,.article-body .photo-row.two,.article-body .photo-row.four{width:100%;margin-left:0;transform:none;}
