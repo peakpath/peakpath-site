@@ -448,13 +448,16 @@ nav.open .mobile-menu{display:block;}
 /* 文章裡的橫排照片：等高並排，--r 是照片的寬高比；手機改成兩張直式並排、橫式放下一列 */
 .article-body .photo-row{width:min(1000px,calc(100vw - 64px));margin-left:50%;transform:translateX(-50%);}
 .article-body .photo-row.two{width:min(820px,calc(100vw - 64px));}
+.article-body .photo-row.four{width:min(1200px,calc(100vw - 64px));}
 .photo-row>div{display:flex;flex-wrap:nowrap;gap:10px;}
 .photo-row a{flex:var(--r) 1 0;min-width:0;display:block;border:0;}
 .photo-row img{width:100%;height:auto;}
 @media (max-width: 640px){
-  .article-body .photo-row,.article-body .photo-row.two{width:100%;margin-left:0;transform:none;}
+  .article-body .photo-row,.article-body .photo-row.two,.article-body .photo-row.four{width:100%;margin-left:0;transform:none;}
   .photo-row>div{flex-wrap:wrap;gap:8px;}
   .photo-row a:nth-child(3){flex-basis:100%;}
+  .photo-row.four a:nth-child(-n+2){flex-basis:100%;}
+  .photo-row.four a:nth-child(3){flex-basis:0;}
 }
 
 .toc{position:static;backdrop-filter:none;border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin:8px 0 8px;background:var(--ink-2);}
