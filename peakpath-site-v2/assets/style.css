@@ -445,6 +445,17 @@ nav.open .mobile-menu{display:block;}
 .article-body th,.article-body td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;}
 .article-body th{color:var(--brass);font-weight:600;}
 .table-scroll{overflow-x:auto;}
+/* 文章裡的橫排照片：等高並排，--r 是照片的寬高比；手機改成兩張直式並排、橫式放下一列 */
+.article-body .photo-row{width:min(1000px,calc(100vw - 64px));margin-left:50%;transform:translateX(-50%);}
+.photo-row>div{display:flex;flex-wrap:nowrap;gap:10px;}
+.photo-row a{flex:var(--r) 1 0;min-width:0;display:block;border:0;}
+.photo-row img{width:100%;height:auto;}
+@media (max-width: 640px){
+  .article-body .photo-row{width:100%;margin-left:0;transform:none;}
+  .photo-row>div{flex-wrap:wrap;gap:8px;}
+  .photo-row a:nth-child(3){flex-basis:100%;}
+}
+
 .toc{position:static;backdrop-filter:none;border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin:8px 0 8px;background:var(--ink-2);}
 .toc b{font-size:13px;color:var(--brass);letter-spacing:.04em;display:block;margin-bottom:8px;}
 .toc ol{margin:0;padding-left:1.2em;font-size:15px;}
